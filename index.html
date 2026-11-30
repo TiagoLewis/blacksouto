@@ -14,7 +14,8 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/InterDisplay-ExtraBold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/InterDisplay-Regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="img/ismael-720.webp" imagesrcset="img/ismael-480.webp 480w, img/ismael-720.webp 720w, img/ismael-960.webp 960w, img/ismael-1254.webp 1254w" imagesizes="(min-width:960px) 560px, 100vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="100vw" media="(min-width:600px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-m-800.webp" imagesrcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" imagesizes="100vw" media="(max-width:599px)" fetchpriority="high">
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-anim');</script>
 <style>
   @font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Light.woff) format("woff");font-weight:300;font-display:swap}
@@ -201,6 +202,38 @@
   @media (max-width:900px){.stage{width:200%;max-width:none;margin-left:-50%}}
   @media (max-width:520px){.stage{width:250%;margin-left:-75%}}
   @media (max-width:767px){.preco-hero{display:grid;margin-top:18px}.preco-hero b{font-size:38px}.plat{padding:6px 0 64px}}
+
+  /* hero com imagem de fundo */
+  .hero-shell{position:relative;isolation:isolate;overflow:hidden;background:#000}
+  .hero-bg{position:absolute;inset:0;z-index:-1}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 30%}
+  .hero-shell::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.7) 34%,rgba(0,0,0,0) 62%),linear-gradient(0deg,var(--bg) 0%,rgba(13,15,18,0) 22%)}
+  .hero-shell .top{border-bottom-color:rgba(255,255,255,.06)}
+  .hero-shell .wrap{grid-template-columns:minmax(0,600px);min-height:min(78vh,760px);padding:48px 0 72px}
+  .hero-nome{position:absolute;right:clamp(24px,6vw,110px);bottom:56px;z-index:1;text-align:right;margin:0}
+  .hero-nome b{display:block;font-size:20px;font-weight:600;letter-spacing:-.01em}
+  .hero-nome span{display:block;font-size:14px;color:var(--gold)}
+  .selos-hero{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+  .selos-hero img{width:auto;height:40px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+  .selos-hero img:first-child{height:52px}
+  @media (max-width:959px){
+    .hero-bg{position:relative;inset:auto;display:block;aspect-ratio:16/10}
+    .hero-bg img{object-position:78% 25%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+    .hero-shell::before{display:none}
+    .hero-shell{background:var(--bg)}
+    .hero-shell .top{position:absolute;top:0;left:0;right:0;z-index:2;border:0}
+    .hero-shell .page{position:static}
+    .hero-shell .wrap{position:relative;z-index:1;margin-top:-90px;min-height:0;padding:0 0 48px}
+    .hero-nome{right:16px;bottom:auto;top:calc(62.5vw - 150px)}
+    .hero-nome b{font-size:15px}.hero-nome span{font-size:12px}
+    .selos-hero{gap:6px}.selos-hero img{height:32px}.selos-hero img:first-child{height:40px}
+  }
+  @media (max-width:599px){
+    .hero-bg{aspect-ratio:1040/960}
+    .hero-bg img{object-position:50% 20%}
+    .hero-nome{top:calc(92.3vw - 170px)}
+  }
+  @media (max-width:379px){.selos-hero{gap:4px}.selos-hero img{height:27px}.selos-hero img:first-child{height:34px}}
   /* revelar ao rolar (igual Angra) */
   .js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js-anim .bl{opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
@@ -292,25 +325,20 @@
 </head>
 <body>
 <!-- ============ HERO ============ -->
+<div class="hero-shell">
+<picture class="hero-bg">
+  <source media="(max-width:599px)" srcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
+  <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Prof. Ismael Souto, especialista em carreiras policiais" fetchpriority="high">
+</picture>
+<p class="hero-nome"><b>Prof. Ismael Souto</b><span>Especialista em carreiras policiais</span></p>
 <div class="page hero">
   <header class="top"><img class="logo" src="img/black-friday-240.webp" srcset="img/black-friday-240.webp 240w, img/black-friday-360.webp 360w" sizes="120px" width="240" height="89" alt="Black Friday Instituto Souto"></header>
   <div class="wrap">
-    <div class="side">
-      <div class="frame">
-        <div class="photo">
-          <img src="img/ismael-720.webp" srcset="img/ismael-480.webp 480w, img/ismael-720.webp 720w, img/ismael-960.webp 960w, img/ismael-1254.webp 1254w" sizes="(min-width:960px) 520px, 100vw" width="1254" height="1254" alt="Prof. Ismael Souto com os brasões dos 7 cursos: PMERJ, Guardas Municipais e Polícias Militares" fetchpriority="high">
-          <div class="creds">
-            <div class="cred"><b>Prof. Ismael Souto</b><span>4 aprovações em concursos</span></div>
-            <div class="cred cred--r"><b>Instituto Souto</b><span>+4.000 alunos aprovados</span></div>
-          </div>
-        </div>
-        <span class="cn tl"></span><span class="cn tr"></span><span class="cn bl"></span><span class="cn br"></span>
-      </div>
-    </div>
     <main class="main">
       <p class="etq"><i></i>Black Friday · Assinatura anual</p>
       <h1>Chegou a Black Friday para quem leva a aprovação a sério. <span class="g">Todos os cursos + o app do Instituto Souto por 1 ano</span></h1>
       <p class="sub">Uma assinatura anual com <b>todos os preparatórios do Prof. Ismael Souto</b>, para as Polícias Militares do Sudeste e as Guardas Municipais do RJ, e acesso ao app de estudos durante 12 meses.</p>
+      <div class="selos-hero" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/brasao-pmerj.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmmg.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmes.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-angra.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-queimados.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-marica.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gc-petropolis.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async"></div>
       <div class="preco-hero"><small>Assinatura anual</small><b>R$&nbsp;797</b><span>todos os cursos + app · 12 meses</span></div>
       <div class="cta">
         <div class="btn-wrap"><a class="btn abrir" href="#" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
@@ -318,6 +346,7 @@
       </div>
     </main>
   </div>
+</div>
 </div>
 <!-- ============ OS 7 CURSOS ============ -->
 <section class="recebe" aria-labelledby="t-cursos">
