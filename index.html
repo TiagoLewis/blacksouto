@@ -288,6 +288,15 @@
     .hero-nome b{font-size:15px}.hero-nome span{font-size:12px}
   }
   @media (max-width:379px){.hero-box .selos-hero{gap:4px}.hero-box .selos-hero img{height:26px}.hero-box .selos-hero img:first-child{height:33px}}
+
+  /* mentores */
+  .mentores{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .mentor{margin:0;border-radius:16px;overflow:hidden;background:#0b0c10;box-shadow:0 24px 44px -26px rgba(17,18,22,.6),0 0 0 1px rgba(17,18,22,.08);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+  .mentor img{width:100%;height:auto;aspect-ratio:440/550;object-fit:cover;display:block}
+  .mentor:hover{transform:translateY(-6px);box-shadow:0 30px 50px -24px rgba(17,18,22,.7),0 0 0 2px var(--gold)}
+  .mentor:first-child{box-shadow:0 24px 44px -26px rgba(17,18,22,.6),0 0 0 2px var(--gold)}
+  .prof-w{padding-top:64px}
+  @media (max-width:767px){.mentores{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}.mentor{border-radius:12px}}
   /* revelar ao rolar (igual Angra) */
   .js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js-anim .bl{opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
@@ -370,7 +379,7 @@
     .ring .vc{width:84px;height:52px;left:-42px;top:-26px;border-radius:7px}
     .prof-txt{grid-template-columns:1fr;gap:16px;margin-top:24px}
     .prof-txt p{font-size:16px}
-    .prof-foot{flex-direction:column;align-items:stretch;text-align:center;gap:22px}
+    .prof-foot{flex-direction:column;align-items:stretch;text-align:center;gap:34px}
     .selo{justify-content:center}
     .lista{justify-items:center}
   }
@@ -464,19 +473,14 @@
 <div class="prof-w">
   <div class="notch" aria-hidden="true"><svg width="132" height="34" viewBox="0 0 132 34"><path d="M0 0H132C112 0 106 34 84 34H48C26 34 20 0 0 0Z" fill="#0d0f12"/><path class="ar" d="M66 9v13m-5-5 5 5 5-5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
   <section class="prof" aria-labelledby="t-prof">
-    <div class="pf-palco">
-      <div class="ring-w" aria-hidden="true"><div class="ring" id="ring"></div></div>
-      <div class="prof-bg"></div>
-      <svg class="arc" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="ar1" d="M44,190 A110,110 0 0 1 128,42"/><path id="ar2" d="M172,42 A110,110 0 0 1 256,190"/></defs><text><textPath href="#ar1" startOffset="4%">Instituto Souto</textPath></text><text><textPath href="#ar2" startOffset="14%">Ismael Souto</textPath></text></svg>
-      <div class="pf-foto"><img src="img/prof-ismael.webp" alt="Prof. Ismael Souto" width="720" height="900" loading="lazy"></div>
-    </div>
     <div class="c">
       <div class="div"></div>
-      <div class="prof-tit"><h2 id="t-prof"><span class="selecionado s1">Quem será seu&nbsp;</span><span class="selecionado s2">professor?</span></h2></div>
+      <div class="prof-tit"><h2 id="t-prof"><span class="selecionado s1">Quem serão seus&nbsp;</span><span class="selecionado s2">mentores?</span></h2></div>
       <div class="div"></div>
+      <div class="mentores"><figure class="mentor rv"><img src="img/mentor-1.webp" alt="Prof. Ismael Souto, Mentoria de Estudos e Direito" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-2.webp" alt="Prof. Sérgio Rodrigues, Constituição Federal" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-3.webp" alt="Prof. Kaio Bastos, História" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-4.webp" alt="Prof. André Play, Informática" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-5.webp" alt="Prof. Léo Martins, Português" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-6.webp" alt="Prof. Vitor Moura, Geografia e Atualidades" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-7.webp" alt="Prof. Alexandre Monteiro, Matemática e RLM" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-8.webp" alt="Prof. Rogério Soares, Constituição Estadual e Legislação" width="440" height="550" loading="lazy" decoding="async"></figure></div>
       <div class="prof-txt">
-        <p class="rv">Ismael Souto é professor especialista em carreiras policiais e fundador do Instituto Souto. Aprovado para Soldado PM, Oficial PM e Sargento da Aeronáutica, sabe na prática o que é estudar para vestir uma farda.</p>
-        <p class="rv dl1">Já ajudou mais de 4.000 alunos a conquistarem a aprovação. Com a <b>assinatura anual da Black Friday</b>, você estuda com todos os cursos dele e usa o app do Instituto Souto durante 12 meses.</p>
+        <p class="rv">O time é liderado pelo Prof. Ismael Souto, especialista em carreiras policiais e fundador do Instituto Souto. Aprovado para Soldado PM, Oficial PM e Sargento da Aeronáutica, ele sabe na prática o que é estudar para vestir uma farda.</p>
+        <p class="rv dl1">Ao lado dele, professores especialistas em cada matéria do edital: Constituição, Português, Matemática e RLM, Informática, História, Geografia e Legislação. Com a <b>assinatura anual</b>, você estuda com todos eles durante 12 meses.</p>
       </div>
       <div class="prof-foot">
         <div class="selo rv"><img src="img/black-friday-240.webp" alt="Black Friday Instituto Souto" width="240" height="89" loading="lazy"><div><small>Black Friday</small><b>Instituto<br>Souto</b></div></div>
@@ -531,31 +535,6 @@ document.getElementById("ano").textContent = new Date().getFullYear();
   const vel = [.05,-.04,.07,-.06,.04,-.05];
   document.getElementById("mural").innerHTML = [0,1,2,3,4,5].map(c =>
     '<div class="col" data-speed="'+vel[c]+'">'+P.filter((_,i)=>i%6===c).concat(P.filter((_,i)=>(i+2)%6===c),P.filter((_,i)=>(i+4)%6===c)).map(tile).join("")+'</div>').join("");
-})();
-/* ---------- anel de vídeos atrás do professor ---------- */
-(function(){
-  const ring = document.getElementById("ring"), N = 8, palco = document.querySelector(".pf-palco");
-  ring.innerHTML = Array.from({length:N}, (_,i) => '<div class="vc"><video muted loop playsinline preload="none" data-src="'+VIDEO_BASE+String(i+1).padStart(2,"0")+'.mp4"></video></div>').join("");
-  const cards = [...ring.querySelectorAll(".vc")];
-  let ang = 0, on = false, last = 0;
-  function orbit(t){
-    const dt = last ? Math.min(50, t-last) : 16; last = t;
-    if (!reduz) ang += dt*0.00016;
-    const m = innerWidth < 768, cw = m ? 84 : 200, RX = Math.max(60, Math.min(m ? 150 : 360, palco.clientWidth/2 - cw/2 - 8)), RY = m ? 30 : 70;
-    cards.forEach((c,i) => {
-      const a = ang + i*Math.PI*2/N, s = Math.sin(a), k = (1+s)/2;
-      c.style.transform = "translate3d("+(Math.cos(a)*RX).toFixed(1)+"px,"+(s*RY - Math.cos(a)*RX*.14).toFixed(1)+"px,0) scale("+(.62+.38*k).toFixed(3)+")";
-      c.style.opacity = (.35+.65*k).toFixed(2);
-      c.style.zIndex = k > .5 ? 60+Math.round(k*30) : 10+Math.round(k*30);
-      c.style.filter = "blur("+((1-k)*1.6).toFixed(2)+"px)";
-    });
-    if (on) requestAnimationFrame(orbit);
-  }
-  orbit(0);
-  new IntersectionObserver(es => es.forEach(e => {
-    ring.querySelectorAll("video").forEach(v => { if (e.isIntersecting){ if (!v.src) v.src = v.dataset.src; v.play().catch(()=>{}); } else v.pause(); });
-    if (e.isIntersecting && !on){ on = true; last = 0; requestAnimationFrame(orbit); } else if (!e.isIntersecting) on = false;
-  }), {rootMargin:"200px 0px"}).observe(palco);
 })();
 /* ---------- revelar ao rolar ---------- */
 (function(){
