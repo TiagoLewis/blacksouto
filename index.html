@@ -101,24 +101,11 @@
   @keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
   /* ============ OS 7 CURSOS (estilo captação Angra, versão Black) ============ */
   .recebe{position:relative;padding:90px 0 100px;overflow:hidden;background:var(--bg);border-top:1px solid #1e1d1a}
-  .mural{position:absolute;inset:-120px -40px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;opacity:.55;z-index:0;filter:blur(4px)}
-  .col{display:grid;gap:14px;align-content:start}
-  .col:nth-child(even){margin-top:-110px}
-  .post{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#101219;border:1px solid rgba(255,255,255,.04)}
-  .post>img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) brightness(.6)}
-  .post .pt{position:absolute;left:12px;right:12px;bottom:12px;font:500 clamp(13px,1.3vw,19px)/1.1 var(--f);letter-spacing:-.01em}
-  .post .pt em{font-style:normal;color:#ffc64a}
-  .post.t{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px}
-  .post.t .pt{position:static}
-  .post.ouro{background:linear-gradient(160deg,#3a2a0c,#0f0b05)}
-  .post.verm{background:linear-gradient(160deg,#3a0a0e,#0f0507)}
-  .post.br{display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(255,198,74,.16),transparent 65%),#120f0a}
-  .post.br img{width:62%;height:auto;object-fit:contain;filter:brightness(.75)}
-  .veil{position:absolute;inset:0;z-index:1;pointer-events:none;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  .mural{position:absolute;inset:0;z-index:0;opacity:.55;background:#0d0f12 center/cover no-repeat;pointer-events:none}
+  .mural.on{background-image:url(img/mural.webp)}
+  .veil{position:absolute;inset:0;z-index:1;pointer-events:none;
     background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(13,15,18,.9),rgba(13,15,18,.72)),linear-gradient(180deg,var(--bg) 0%,transparent 14%,transparent 86%,var(--bg) 100%)}
   .c{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 24px}
-  .recebe .c{transform:translateZ(0)}
-  .mural{pointer-events:none;contain:strict}
   .tit{text-align:center;font:500 clamp(32px,4vw,50px)/1.08 var(--f);letter-spacing:-.04em}
   .dgw{color:#e9e9ed}
   .dgb{background:var(--grad2);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -364,7 +351,6 @@
     @keyframes cur-m{0%{transform:translate(-50px,46px);opacity:0}12%{opacity:1}38%{transform:translate(0,0)}44%{transform:translate(0,0) scale(.86)}50%{transform:translate(0,0) scale(1)}72%{transform:translate(0,0);opacity:1}90%,100%{transform:translate(-50px,46px);opacity:0}}
     .recebe{padding:64px 0 72px}
     .c{padding:0 20px}
-    .mural{grid-template-columns:repeat(3,1fr);gap:10px}
     .col:nth-child(n+4){display:none}
     .cursos{grid-template-columns:1fr;gap:44px;margin-top:40px}
     .thumb .num{left:18px;top:12px}
@@ -521,20 +507,12 @@ const PIXEL_ID = "";
 const VIDEO_BASE = "video/";
 const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.getElementById("ano").textContent = new Date().getFullYear();
-/* ---------- mural de artes desfocado (seção 2) ---------- */
+/* ---------- mural de artes (imagem já desfocada, sem filtros = sem bug de GPU) ---------- */
 (function(){
-  const B = n => "img/selo-"+n+".webp";
-  const P = [["img","","A maior <em>Black</em>"],["t","ouro","Assinatura <em>anual</em>"],["br","pmerj"],["t","verm","App <em>incluso</em>"],
-    ["br","gcm-angra"],["img","r","+4.000 <em>aprovados</em>"],["t","","R$ <em>797</em>"],["br","gm-marica"],
-    ["t","ouro","12 <em>meses</em>"],["br","pm-sao-paulo"],["img","l","Todos os <em>cursos</em>"],["br","gm-sao-goncalo"],
-    ["t","verm","Black <em>Souto</em>"],["br","gm-queimados"],["br","gcm-saquarema"],["br","pmmg"],["t","","Carreiras <em>policiais</em>"],["br","pmes"],["br","gc-petropolis"]];
-  const tile = ([k,a,txt]) => k === "img"
-    ? '<div class="post"><img src="img/prof-ismael.webp" alt="" loading="lazy" decoding="async" style="object-position:'+(a==="r"?"75%":a==="l"?"25%":"50%")+' 15%"><div class="pt">'+txt+'</div></div>'
-    : k === "br" ? '<div class="post br"><img src="'+B(a)+'" alt="" loading="lazy" decoding="async"></div>'
-    : '<div class="post t '+a+'"><div class="pt">'+txt+'</div></div>';
-  const vel = [.05,-.04,.07,-.06,.04,-.05];
-  document.getElementById("mural").innerHTML = [0,1,2,3,4,5].map(c =>
-    '<div class="col" data-speed="'+vel[c]+'">'+P.filter((_,i)=>i%6===c).concat(P.filter((_,i)=>(i+2)%6===c),P.filter((_,i)=>(i+4)%6===c)).map(tile).join("")+'</div>').join("");
+  const m = document.getElementById("mural");
+  if (!("IntersectionObserver" in window)) { m.classList.add("on"); return; }
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting){ m.classList.add("on"); io.disconnect(); } }, {rootMargin:"800px 0px"});
+  io.observe(m);
 })();
 /* ---------- revelar ao rolar ---------- */
 (function(){
@@ -581,7 +559,10 @@ document.querySelectorAll(".checkout").forEach(a => {
 document.querySelectorAll(".ir-preco").forEach(a => a.addEventListener("click", e => {
   const alvo = document.getElementById("preco"); if (!alvo) return;
   e.preventDefault();
-  alvo.scrollIntoView({behavior: reduz ? "auto" : "smooth", block: "center"});
+  document.getElementById("mural").classList.add("on");
+  document.querySelectorAll(".recebe .rv,.recebe .bl,.lista-oferta").forEach(el => el.classList.add("on"));
+  const r = alvo.getBoundingClientRect(), y = Math.max(0, scrollY + r.top - Math.max(16, (innerHeight - r.height)/2));
+  scrollTo({top: y, behavior: reduz ? "auto" : "smooth"});
   alvo.classList.remove("pisca-preco"); void alvo.offsetWidth; alvo.classList.add("pisca-preco");
 }));
 /* ---------- demonstrações do app (vídeos curtos em loop, iguais aos do Angra) ---------- */
