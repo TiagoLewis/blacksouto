@@ -14,8 +14,8 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/InterDisplay-ExtraBold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/InterDisplay-Regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="100vw" media="(min-width:600px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="img/hero-m-800.webp" imagesrcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" imagesizes="100vw" media="(max-width:599px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="100vw" media="(min-width:900px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-m-800.webp" imagesrcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-anim');</script>
 <style>
   @font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Light.woff) format("woff");font-weight:300;font-display:swap}
@@ -103,7 +103,7 @@
   @keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
   /* ============ OS 7 CURSOS (estilo captação Angra, versão Black) ============ */
   .recebe{position:relative;padding:90px 0 100px;overflow:hidden;background:var(--bg);border-top:1px solid #1e1d1a}
-  .mural{position:absolute;inset:-120px -40px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;opacity:.55;z-index:0}
+  .mural{position:absolute;inset:-120px -40px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;opacity:.55;z-index:0;filter:blur(4px)}
   .col{display:grid;gap:14px;align-content:start;will-change:transform}
   .col:nth-child(even){margin-top:-110px}
   .post{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#101219;border:1px solid rgba(255,255,255,.04)}
@@ -203,37 +203,6 @@
   @media (max-width:520px){.stage{width:250%;margin-left:-75%}}
   @media (max-width:767px){.preco-hero{display:grid;margin-top:18px}.preco-hero b{font-size:38px}.plat{padding:6px 0 64px}}
 
-  /* hero com imagem de fundo */
-  .hero-shell{position:relative;isolation:isolate;overflow:hidden;background:#000}
-  .hero-bg{position:absolute;inset:0;z-index:-1}
-  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 30%}
-  .hero-shell::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.7) 34%,rgba(0,0,0,0) 62%),linear-gradient(0deg,var(--bg) 0%,rgba(13,15,18,0) 22%)}
-  .hero-shell .top{border-bottom-color:rgba(255,255,255,.06)}
-  .hero-shell .wrap{grid-template-columns:minmax(0,600px);min-height:min(78vh,760px);padding:48px 0 72px}
-  .hero-nome{position:absolute;right:clamp(24px,6vw,110px);bottom:56px;z-index:1;text-align:right;margin:0}
-  .hero-nome b{display:block;font-size:20px;font-weight:600;letter-spacing:-.01em}
-  .hero-nome span{display:block;font-size:14px;color:var(--gold)}
-  .selos-hero{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
-  .selos-hero img{width:auto;height:40px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
-  .selos-hero img:first-child{height:52px}
-  @media (max-width:959px){
-    .hero-bg{position:relative;inset:auto;display:block;aspect-ratio:16/10}
-    .hero-bg img{object-position:78% 25%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
-    .hero-shell::before{display:none}
-    .hero-shell{background:var(--bg)}
-    .hero-shell .top{position:absolute;top:0;left:0;right:0;z-index:2;border:0}
-    .hero-shell .page{position:static}
-    .hero-shell .wrap{position:relative;z-index:1;margin-top:-90px;min-height:0;padding:0 0 48px}
-    .hero-nome{right:16px;bottom:auto;top:calc(62.5vw - 150px)}
-    .hero-nome b{font-size:15px}.hero-nome span{font-size:12px}
-    .selos-hero{gap:6px}.selos-hero img{height:32px}.selos-hero img:first-child{height:40px}
-  }
-  @media (max-width:599px){
-    .hero-bg{aspect-ratio:1040/960}
-    .hero-bg img{object-position:50% 20%}
-    .hero-nome{top:calc(92.3vw - 170px)}
-  }
-  @media (max-width:379px){.selos-hero{gap:4px}.selos-hero img{height:27px}.selos-hero img:first-child{height:34px}}
   .preco-bloq{scroll-margin:120px}
   .pisca-preco .preco-final{animation:piscaPreco 1.4s ease-out .5s 2}
   @keyframes piscaPreco{50%{text-shadow:0 0 40px rgba(255,198,74,.8);transform:scale(1.05)}}
@@ -257,6 +226,68 @@
   .gbody p{color:var(--gray);font-size:15px;line-height:1.55}
   @media (max-width:900px){.gcard.wide{display:block}}
   @media (max-width:767px){.gcards{grid-template-columns:1fr;gap:16px;margin-top:36px}}
+
+  /* ===== HERO: proporção fixa (16:9) em todas as telas grandes, tudo escala junto (cqw) ===== */
+  .hero-shell{position:relative;background:#000;overflow:hidden;isolation:isolate}
+  .hero-box{position:relative;width:min(100%,177.78svh,1920px);margin:0 auto;aspect-ratio:1920/1080;container-type:inline-size}
+  .hero-bg{position:absolute;inset:0;z-index:-1}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;display:block}
+  @media (min-width:900px){.hero-bg img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}}
+  .hero-box::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.62) 34%,rgba(0,0,0,0) 58%),linear-gradient(0deg,var(--bg) 0%,rgba(13,15,18,0) 14%)}
+  .hero-shell::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#000 0%,#000 50%,#050505 100%)}
+  .hero-box .top{position:absolute;top:2.2cqw;left:7cqw;right:auto;height:auto;margin:0;padding:0;border:0}
+  .hero-box .logo{width:7.2cqw;min-width:70px}
+  .hero-box .main{position:absolute;left:7cqw;top:53%;transform:translateY(-50%);width:41cqw;padding:0}
+  .hero-box .etq{font-size:max(10px,.72cqw);gap:.6cqw}
+  .hero-box h1{margin-top:1cqw;font-size:3.05cqw;line-height:1.05;letter-spacing:-.04em}
+  .hero-box h1{font-weight:600;color:var(--txt)}
+  .hero-box h1 .g{display:block;margin-top:.35cqw;padding-bottom:.06em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-box .sub{color:var(--txt2)}.hero-box .sub b{color:var(--txt);font-weight:600}
+  .hero-box .sub{margin-top:1.2cqw;font-size:max(12px,1.02cqw);line-height:1.45;max-width:none}
+  .selos-hero{display:flex;flex-wrap:wrap;align-items:center}
+  .selos-hero img{width:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+  .hero-box .selos-hero{margin-top:1.4cqw;gap:.55cqw}
+  .hero-box .selos-hero img{height:2.35cqw}
+  .hero-box .selos-hero img:first-child{height:3cqw}
+  .hero-box .preco-hero{margin-top:1.5cqw;padding:.9cqw 1.3cqw;border-radius:.7cqw;gap:.15cqw}
+  .hero-box .preco-hero small{font-size:max(9px,.62cqw)}
+  .hero-box .preco-hero b{font-size:2.6cqw}
+  .hero-box .preco-hero span{font-size:max(10px,.78cqw)}
+  .hero-box .cta{margin-top:1.6cqw}
+  .hero-box .btn{min-height:0;padding:1.05cqw 1.9cqw;gap:.6cqw;font-size:max(11px,.88cqw);border-radius:.45cqw}
+  .hero-box .btn .wa-ic{width:1.2cqw;height:1.2cqw;min-width:14px;min-height:14px}
+  .hero-box .note{margin-top:.8cqw;font-size:max(10px,.72cqw)}
+  .hero-nome{position:absolute;right:7cqw;bottom:3.2cqw;z-index:1;margin:0;text-align:right}
+  .hero-nome b{display:block;font-size:max(12px,1.15cqw);font-weight:600;letter-spacing:-.01em}
+  .hero-nome span{display:block;font-size:max(10px,.8cqw);color:var(--gold)}
+  .js-anim .hero-box .main>*{animation:entra .8s var(--ease) both}
+  /* telas menores que 900px: empilha (foto em cima, texto embaixo) */
+  @media (max-width:899px){
+    .hero-box{width:100%;aspect-ratio:auto;container-type:normal;display:flex;flex-direction:column}
+    .hero-box::before,.hero-shell::after{display:none}
+    .hero-shell{background:var(--bg)}
+    .hero-bg{position:relative;inset:auto;aspect-ratio:1040/960;max-height:78svh;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+    .hero-bg img{object-position:50% 20%}
+    .hero-box .top{top:14px;left:18px}
+    .hero-box .logo{width:96px}
+    .hero-box .main{position:relative;left:auto;top:auto;transform:none;width:100%;max-width:600px;margin:-80px auto 0;padding:0 20px 48px}
+    .hero-box .etq{font-size:11px;gap:9px}
+    .hero-box h1{margin-top:12px;font-size:clamp(27px,7.6vw,40px);line-height:1.08}
+    .hero-box h1 .g{margin-top:.2em}
+    .hero-box .sub{margin-top:14px;font-size:15.5px}
+    .hero-box .selos-hero{margin-top:18px;gap:6px}
+    .hero-box .selos-hero img{height:30px}
+    .hero-box .selos-hero img:first-child{height:38px}
+    .hero-box .preco-hero{display:grid;margin-top:18px;padding:14px 18px;border-radius:10px}
+    .hero-box .preco-hero small{font-size:11px}.hero-box .preco-hero b{font-size:38px}.hero-box .preco-hero span{font-size:13px}
+    .hero-box .cta{margin-top:22px}
+    .hero-box .btn{padding:16px 18px;font-size:14px;gap:8px;border-radius:6px;width:100%}
+    .hero-box .btn .wa-ic{width:20px;height:20px}
+    .hero-box .note{margin-top:12px;font-size:13px}
+    .hero-nome{right:18px;bottom:auto;top:calc(min(78svh, 92.3vw) - 150px)}
+    .hero-nome b{font-size:15px}.hero-nome span{font-size:12px}
+  }
+  @media (max-width:379px){.hero-box .selos-hero{gap:4px}.hero-box .selos-hero img{height:26px}.hero-box .selos-hero img:first-child{height:33px}}
   /* revelar ao rolar (igual Angra) */
   .js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js-anim .bl{opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
@@ -348,16 +379,14 @@
 </head>
 <body>
 <!-- ============ HERO ============ -->
-<div class="hero-shell">
+<section class="hero-shell" aria-label="Black Friday Souto">
+<div class="hero-box">
 <picture class="hero-bg">
-  <source media="(max-width:599px)" srcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
+  <source media="(max-width:899px)" srcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
   <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Prof. Ismael Souto, especialista em carreiras policiais" fetchpriority="high">
 </picture>
-<p class="hero-nome"><b>Prof. Ismael Souto</b><span>Especialista em carreiras policiais</span></p>
-<div class="page hero">
-  <header class="top"><img class="logo" src="img/black-friday-240.webp" srcset="img/black-friday-240.webp 240w, img/black-friday-360.webp 360w" sizes="120px" width="240" height="89" alt="Black Friday Instituto Souto"></header>
-  <div class="wrap">
-    <main class="main">
+<header class="top"><img class="logo" src="img/black-friday-240.webp" srcset="img/black-friday-240.webp 240w, img/black-friday-360.webp 360w" sizes="120px" width="240" height="89" alt="Black Friday Instituto Souto"></header>
+<main class="main">
       <p class="etq"><i></i>Black Friday · Assinatura anual</p>
       <h1>Chegou a Black Friday para quem leva a aprovação a sério. <span class="g">Todos os cursos + o app do Instituto Souto por 1 ano</span></h1>
       <p class="sub">Uma assinatura anual com <b>todos os preparatórios do Prof. Ismael Souto</b>, para as Polícias Militares do Sudeste e as Guardas Municipais do RJ, e acesso ao app de estudos durante 12 meses.</p>
@@ -368,9 +397,9 @@
         <p class="note"><i></i>12 meses de acesso a todos os cursos e ao app</p>
       </div>
     </main>
-  </div>
+<p class="hero-nome"><b>Prof. Ismael Souto</b><span>Especialista em carreiras policiais</span></p>
 </div>
-</div>
+</section>
 <!-- ============ OS 7 CURSOS ============ -->
 <section class="recebe" aria-labelledby="t-cursos">
   <div class="mural" id="mural" aria-hidden="true"></div>
