@@ -234,6 +234,10 @@
     .hero-nome{top:calc(92.3vw - 170px)}
   }
   @media (max-width:379px){.selos-hero{gap:4px}.selos-hero img{height:27px}.selos-hero img:first-child{height:34px}}
+  .preco-bloq{scroll-margin:120px}
+  .pisca-preco .preco-final{animation:piscaPreco 1.4s ease-out .5s 2}
+  @keyframes piscaPreco{50%{text-shadow:0 0 40px rgba(255,198,74,.8);transform:scale(1.05)}}
+  .preco-final{display:inline-block}
   /* revelar ao rolar (igual Angra) */
   .js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js-anim .bl{opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
@@ -341,7 +345,7 @@
       <div class="selos-hero" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/brasao-pmerj.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmmg.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmes.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-angra.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-queimados.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-marica.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gc-petropolis.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async"></div>
       <div class="preco-hero"><small>Assinatura anual</small><b>R$&nbsp;797</b><span>todos os cursos + app · 12 meses</span></div>
       <div class="cta">
-        <div class="btn-wrap"><a class="btn abrir" href="#" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+        <div class="btn-wrap"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
         <p class="note"><i></i>12 meses de acesso a todos os cursos e ao app</p>
       </div>
     </main>
@@ -372,14 +376,14 @@
         <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:9"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span></span><span class="nm"><small>Acesso</small>12 meses de acesso</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
       </ul>
-      <div class="preco-bloq">
+      <div class="preco-bloq" id="preco">
         <div class="pb-txt"><small>Black Friday · Assinatura anual</small><strong>Tudo isso por</strong></div>
         <div class="pb-valor"><span class="preco-final">R$&nbsp;797</span><span class="cadeado">Todos os cursos + app · 12 meses</span></div>
       </div>
     </div>
     <div class="centro">
       <p class="nota rv">Uma assinatura, todos os cursos e o app. <b>Garanta o valor de Black Friday.</b></p>
-      <div class="btn-wrap rv dl1"><a class="btn abrir" href="#" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Garantir por R$ 797</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+      <div class="btn-wrap rv dl1"><a class="btn checkout" href="https://pay.hub.la/IVrfsskq7SX36LkzSkJi" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Garantir por R$ 797</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
     </div>
   </div>
 </section>
@@ -427,7 +431,7 @@
       </div>
       <div class="prof-foot">
         <div class="selo rv"><img src="img/black-friday-240.webp" alt="Black Friday Instituto Souto" width="240" height="89" loading="lazy"><div><small>Black Friday</small><b>Instituto<br>Souto</b></div></div>
-        <div class="btn-wrap rv dl1"><a class="btn abrir" href="#" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero assinar</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+        <div class="btn-wrap rv dl1"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero assinar</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
         <ul class="lista rv dl2">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Todos os cursos por 1 ano</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.6v6.8l5.6-3.4z" fill="url(#gw)" stroke="none"/></svg>App do Instituto Souto incluso</li>
@@ -454,8 +458,8 @@
 </svg>
 <script>
 /* ===================== CONFIGURAÇÃO: só mexa aqui ===================== */
-// 1) Link do checkout da assinatura anual (Hubla, Kiwify etc.). Vazio = botões abrem o WhatsApp de vendas.
-const CHECKOUT_URL = "";
+// 1) Link do checkout da assinatura anual (Hubla). As UTMs da página (utm_*, fbclid) são repassadas pro checkout.
+const CHECKOUT_URL = "https://pay.hub.la/IVrfsskq7SX36LkzSkJi?utm_source=Grupo";
 // WhatsApp de vendas (usado enquanto o checkout estiver vazio)
 const WHATS_VENDAS = "https://wa.me/5521966416464?text=" + encodeURIComponent("Olá! Quero a assinatura anual da Black Friday Souto (todos os cursos + app por R$ 797).");
 // 2) ID do Pixel da Meta (só números). Vazio = sem pixel.
@@ -535,12 +539,23 @@ function ligaPixel(){
   fbq('init', PIXEL_ID); fbq('track', 'PageView');
 }
 ["scroll","pointerdown","pointermove","touchstart","keydown"].forEach(ev => addEventListener(ev, ligaPixel, {once:true, passive:true}));
-/* ---------- botões: checkout da assinatura (ou WhatsApp de vendas) ---------- */
-const DESTINO = CHECKOUT_URL || WHATS_VENDAS;
-document.querySelectorAll(".abrir").forEach(a => {
-  a.href = DESTINO;
-  a.addEventListener("click", () => { ligaPixel(); if (window.fbq && PIXEL_ID) fbq("track", CHECKOUT_URL ? "InitiateCheckout" : "Contact", {value:797, currency:"BRL"}); });
+/* ---------- botões: os de cima/baixo descem até o preço; o do preço abre o checkout ---------- */
+const checkoutHref = (() => {
+  if (!CHECKOUT_URL) return WHATS_VENDAS;
+  const u = new URL(CHECKOUT_URL), q = new URLSearchParams(location.search);
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid"].forEach(k => { if (q.get(k)) u.searchParams.set(k, q.get(k)); });
+  return u.toString();
+})();
+document.querySelectorAll(".checkout").forEach(a => {
+  a.href = checkoutHref;
+  a.addEventListener("click", () => { ligaPixel(); if (window.fbq && PIXEL_ID) fbq("track", "InitiateCheckout", {value:797, currency:"BRL"}); });
 });
+document.querySelectorAll(".ir-preco").forEach(a => a.addEventListener("click", e => {
+  const alvo = document.getElementById("preco"); if (!alvo) return;
+  e.preventDefault();
+  alvo.scrollIntoView({behavior: reduz ? "auto" : "smooth", block: "center"});
+  alvo.classList.remove("pisca-preco"); void alvo.offsetWidth; alvo.classList.add("pisca-preco");
+}));
 /* ---------- notebook abrindo com o app (seção "por dentro") ---------- */
 (function(){
   const lap = document.getElementById("laptop"); if (!lap) return;
