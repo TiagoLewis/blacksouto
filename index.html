@@ -12,10 +12,8 @@
 <meta property="og:image" content="img/compartilhar.jpg">
 <link rel="icon" href="img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" href="fonts/InterDisplay-ExtraBold.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="fonts/InterDisplay-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="100vw" media="(min-width:900px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="img/hero-m-800.webp" imagesrcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-m-800.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-640.webp 640w, img/hero-m-800.webp 800w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-anim');</script>
 <style>
   @font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Light.woff) format("woff");font-weight:300;font-display:swap}
@@ -182,7 +180,8 @@
   /* o app por dentro */
   .plat{position:relative;overflow:hidden;padding:20px 0 90px;background:var(--bg)}
   .stage-wrap{position:relative;overflow:hidden;margin-top:28px}
-  .stage{--open:1;position:relative;width:100%;max-width:1600px;margin:0 auto;aspect-ratio:2560/960;background:url("img/plat-bg.webp") center/100% 100% no-repeat;perspective:1500px;perspective-origin:50% -30%}
+  .stage.vis{background-image:url("img/plat-bg.webp")}
+  .stage{--open:1;position:relative;width:100%;max-width:1600px;margin:0 auto;aspect-ratio:2560/960;background:#0d0f12 center/100% 100% no-repeat;perspective:1500px;perspective-origin:50% -30%}
   .stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--bg),rgba(13,15,18,0) 12%,rgba(13,15,18,0) 88%,var(--bg)),linear-gradient(0deg,var(--bg),rgba(13,15,18,0) 26%),linear-gradient(180deg,var(--bg),rgba(13,15,18,0) 10%)}
   .lid2{position:absolute;z-index:2;left:37.42%;top:7.5%;width:23.71%;height:44.06%;transform-origin:50% 100%;transform:rotateX(calc((1 - var(--open)) * -89deg));transform-style:preserve-3d;will-change:transform}
   .lid2-front,.lid2-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
@@ -260,7 +259,6 @@
   .hero-nome{position:absolute;right:7cqw;bottom:3.2cqw;z-index:1;margin:0;text-align:right}
   .hero-nome b{display:block;font-size:max(12px,1.15cqw);font-weight:600;letter-spacing:-.01em}
   .hero-nome span{display:block;font-size:max(10px,.8cqw);color:var(--gold)}
-  .js-anim .hero-box .main>*{animation:entra .8s var(--ease) both}
   /* telas menores que 900px: empilha (foto em cima, texto embaixo) */
   @media (max-width:899px){
     .hero-box{width:100%;aspect-ratio:auto;container-type:normal;display:flex;flex-direction:column}
@@ -382,7 +380,7 @@
 <section class="hero-shell" aria-label="Black Friday Souto">
 <div class="hero-box">
 <picture class="hero-bg">
-  <source media="(max-width:899px)" srcset="img/hero-m-520.webp 520w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
+  <source media="(max-width:899px)" srcset="img/hero-m-480.webp 480w, img/hero-m-640.webp 640w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
   <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Prof. Ismael Souto, especialista em carreiras policiais" fetchpriority="high">
 </picture>
 <header class="top"><img class="logo" src="img/black-friday-240.webp" srcset="img/black-friday-240.webp 240w, img/black-friday-360.webp 360w" sizes="120px" width="240" height="89" alt="Black Friday Instituto Souto"></header>
@@ -390,7 +388,7 @@
       <p class="etq"><i></i>Black Friday · Assinatura anual</p>
       <h1>Chegou a Black Friday para quem leva a aprovação a sério. <span class="g">Todos os cursos + o app do Instituto Souto por 1 ano</span></h1>
       <p class="sub">Uma assinatura anual com <b>todos os preparatórios do Prof. Ismael Souto</b>, para as Polícias Militares do Sudeste e as Guardas Municipais do RJ, e acesso ao app de estudos durante 12 meses.</p>
-      <div class="selos-hero" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/brasao-pmerj.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmmg.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-pmes.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-angra.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-queimados.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-marica.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gc-petropolis.webp" alt="" width="40" height="44" decoding="async"><img src="img/brasao-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async"></div>
+      <div class="selos-hero" role="img" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/selo-pmerj.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmmg.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmes.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-angra.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-queimados.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-marica.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gc-petropolis.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"></div>
       <div class="preco-hero"><small>Assinatura anual</small><b>R$&nbsp;797</b><span>todos os cursos + app · 12 meses</span></div>
       <div class="cta">
         <div class="btn-wrap"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
@@ -409,16 +407,16 @@
     <p class="sub2 rv dl1">Todos os cursos do Prof. Ismael Souto e o app do Instituto Souto, liberados por 12 meses.</p>
     <div class="lista-oferta">
       <ul>
-        <li style="--i:0"><img src="img/brasao-pmerj.webp" width="231" height="260" alt="Brasão PMERJ" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMERJ</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:1"><img src="img/brasao-gcm-angra.webp" width="138" height="173" alt="Brasão GCM Angra dos Reis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Angra dos Reis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:2"><img src="img/brasao-gm-queimados.webp" width="139" height="165" alt="Brasão GM Queimados" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM Queimados</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:3"><img src="img/brasao-gm-marica.webp" width="167" height="177" alt="Brasão GM Maricá" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM Maricá</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:4"><img src="img/brasao-gm-sao-goncalo.webp" width="139" height="182" alt="Brasão GM São Gonçalo" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM São Gonçalo</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:5"><img src="img/brasao-pm-sao-paulo.webp" width="164" height="152" alt="Brasão PM São Paulo" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PM São Paulo</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:6"><img src="img/brasao-pmmg.webp" width="234" height="260" alt="Brasão PMMG" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMMG</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:6"><img src="img/brasao-pmes.webp" width="205" height="260" alt="Brasão PMES" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMES</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:6"><img src="img/brasao-gc-petropolis.webp" width="137" height="176" alt="Brasão Guarda Civil de Petrópolis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>Guarda Civil de Petrópolis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><img src="img/brasao-gcm-saquarema.webp" width="260" height="253" alt="Brasão GCM Saquarema" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Saquarema</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:0"><img src="img/selo-pmerj.webp" width="40" height="40" alt="Brasão PMERJ" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMERJ</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:1"><img src="img/selo-gcm-angra.webp" width="40" height="40" alt="Brasão GCM Angra dos Reis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Angra dos Reis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:2"><img src="img/selo-gm-queimados.webp" width="40" height="40" alt="Brasão GM Queimados" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM Queimados</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:3"><img src="img/selo-gm-marica.webp" width="40" height="40" alt="Brasão GM Maricá" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM Maricá</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:4"><img src="img/selo-gm-sao-goncalo.webp" width="40" height="40" alt="Brasão GM São Gonçalo" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GM São Gonçalo</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:5"><img src="img/selo-pm-sao-paulo.webp" width="40" height="40" alt="Brasão PM São Paulo" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PM São Paulo</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:6"><img src="img/selo-pmmg.webp" width="40" height="40" alt="Brasão PMMG" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMMG</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:6"><img src="img/selo-pmes.webp" width="40" height="40" alt="Brasão PMES" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMES</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:6"><img src="img/selo-gc-petropolis.webp" width="40" height="40" alt="Brasão Guarda Civil de Petrópolis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>Guarda Civil de Petrópolis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><img src="img/selo-gcm-saquarema.webp" width="40" height="40" alt="Brasão GCM Saquarema" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Saquarema</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
 
         <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Preparatórios</small>Todos os outros cursos do Prof. Ismael</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
@@ -443,9 +441,9 @@
     <p class="sub2 rv dl1">Na assinatura anual você usa o app de estudos do Instituto Souto: aulas, plano de estudos, banco de questões e acompanhamento do seu desempenho, tudo no mesmo lugar.</p>
   </div>
   <div class="stage-wrap">
-    <div class="stage" id="laptop" aria-label="App do Instituto Souto abrindo em um notebook sobre uma rocha">
+    <div class="stage" id="laptop" role="img" aria-label="App do Instituto Souto abrindo em um notebook sobre uma rocha">
       <div class="lid2">
-        <div class="lid2-front"><div class="lid2-screen"><video src="video/plataforma.mp4" poster="img/plataforma-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div></div>
+        <div class="lid2-front"><div class="lid2-screen"><video data-src="video/plataforma.mp4" data-poster="img/plataforma-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div></div>
         <div class="lid2-back" aria-hidden="true"><span>INSTITUTO SOUTO</span></div>
       </div>
       <div class="stage-glow" aria-hidden="true"></div>
@@ -453,7 +451,7 @@
   </div>
   <div class="c">
     <div class="url-wrap"><span class="url-chip"><i aria-hidden="true"></i>app.institutosouto.com.br</span></div>
-    <div class="feats" aria-label="Recursos do app">
+    <div class="feats" role="group" aria-label="Recursos do app">
       <span>Meus cursos</span><span>Plano de estudos</span><span>Banco de questões</span><span>Flashcards</span><span>Discursiva</span><span>Fale com o mentor</span><span>Desempenho</span><span>Pontuação</span>
     </div>
     <div class="gcards" id="gcards"></div>
@@ -519,7 +517,7 @@ const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.getElementById("ano").textContent = new Date().getFullYear();
 /* ---------- mural de artes desfocado (seção 2) ---------- */
 (function(){
-  const B = n => "img/brasao-"+n+".webp";
+  const B = n => "img/selo-"+n+".webp";
   const P = [["img","","A maior <em>Black</em>"],["t","ouro","Assinatura <em>anual</em>"],["br","pmerj"],["t","verm","App <em>incluso</em>"],
     ["br","gcm-angra"],["img","r","+4.000 <em>aprovados</em>"],["t","","R$ <em>797</em>"],["br","gm-marica"],
     ["t","ouro","12 <em>meses</em>"],["br","pm-sao-paulo"],["img","l","Todos os <em>cursos</em>"],["br","gm-sao-goncalo"],
@@ -625,13 +623,14 @@ document.querySelectorAll(".ir-preco").forEach(a => a.addEventListener("click", 
 (function(){
   const lap = document.getElementById("laptop"); if (!lap) return;
   const vid = lap.querySelector("video"); let playing = false;
+  new IntersectionObserver((es,o) => es.forEach(e => { if (e.isIntersecting){ lap.classList.add("vis"); vid.poster = vid.dataset.poster; vid.src = vid.dataset.src; o.disconnect(); } }), {rootMargin:"600px 0px"}).observe(lap);
   function upd(){
     const r = lap.getBoundingClientRect(), vh = innerHeight || 800;
     let t = (vh*.95 - r.top)/(vh*.55); t = Math.max(0, Math.min(1, t));
     const e = 1 - Math.pow(1-t, 3);
     lap.style.setProperty("--open", reduz ? 1 : e.toFixed(3));
     const vis = r.bottom > 0 && r.top < vh;
-    if (vis && e > .85 && !playing){ const pr = vid.play(); if (pr && pr.catch) pr.catch(()=>{}); playing = true; }
+    if (vis && e > .85 && !playing && vid.src){ const pr = vid.play(); if (pr && pr.catch) pr.catch(()=>{}); playing = true; }
     if (!vis && playing){ vid.pause(); playing = false; }
   }
   let tk = false;
