@@ -337,6 +337,7 @@
         <li style="--i:6"><img src="img/brasao-pmmg.webp" width="234" height="260" alt="Brasão PMMG" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMMG</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:6"><img src="img/brasao-pmes.webp" width="205" height="260" alt="Brasão PMES" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMES</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:6"><img src="img/brasao-gc-petropolis.webp" width="137" height="176" alt="Brasão Guarda Civil de Petrópolis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>Guarda Civil de Petrópolis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><img src="img/brasao-gcm-saquarema.webp" width="260" height="253" alt="Brasão GCM Saquarema" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Saquarema</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
 
         <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Preparatórios</small>Todos os outros cursos do Prof. Ismael</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
@@ -440,7 +441,7 @@ document.getElementById("ano").textContent = new Date().getFullYear();
   const P = [["img","","A maior <em>Black</em>"],["t","ouro","Assinatura <em>anual</em>"],["br","pmerj"],["t","verm","App <em>incluso</em>"],
     ["br","gcm-angra"],["img","r","+4.000 <em>aprovados</em>"],["t","","R$ <em>797</em>"],["br","gm-marica"],
     ["t","ouro","12 <em>meses</em>"],["br","pm-sao-paulo"],["img","l","Todos os <em>cursos</em>"],["br","gm-sao-goncalo"],
-    ["t","verm","Black <em>Souto</em>"],["br","gm-queimados"],["br","pmmg"],["t","","Carreiras <em>policiais</em>"],["br","pmes"],["br","gc-petropolis"]];
+    ["t","verm","Black <em>Souto</em>"],["br","gm-queimados"],["br","gcm-saquarema"],["br","pmmg"],["t","","Carreiras <em>policiais</em>"],["br","pmes"],["br","gc-petropolis"]];
   const tile = ([k,a,txt]) => k === "img"
     ? '<div class="post"><img src="img/prof-ismael.webp" alt="" loading="lazy" decoding="async" style="object-position:'+(a==="r"?"75%":a==="l"?"25%":"50%")+' 15%"><div class="pt">'+txt+'</div></div>'
     : k === "br" ? '<div class="post br"><img src="'+B(a)+'" alt="" loading="lazy" decoding="async"></div>'
