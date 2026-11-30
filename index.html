@@ -238,6 +238,25 @@
   .pisca-preco .preco-final{animation:piscaPreco 1.4s ease-out .5s 2}
   @keyframes piscaPreco{50%{text-shadow:0 0 40px rgba(255,198,74,.8);transform:scale(1.05)}}
   .preco-final{display:inline-block}
+
+  /* demonstrações do app (gifs) */
+  .gcards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px}
+  .gcard{background:linear-gradient(180deg,#121419,#0b0c10);border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;transition:transform .35s var(--ease),border-color .35s}
+  .gcard:hover{transform:translateY(-6px);border-color:rgba(255,198,74,.4)}
+  .gmedia{position:relative;aspect-ratio:560/337;background:#15161d;overflow:hidden}
+  .gmedia video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .gmedia .live{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.75);color:#fff;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;font-weight:700;letter-spacing:.1em;padding:5px 10px;border-radius:999px;display:inline-flex;gap:7px;align-items:center}
+  .gmedia .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff3b30}
+  .gcard.wide{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;align-items:center}
+  .gcard.wide .gbody{padding:28px 32px}
+  .gcard.wide h3{font-size:26px}
+  .gbody{padding:20px 22px 24px}
+  .gmeta{display:flex;justify-content:space-between;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .gmeta span:last-child{color:var(--txt3)}
+  .gbody h3{font-size:22px;font-weight:600;letter-spacing:-.02em;margin:0 0 6px}
+  .gbody p{color:var(--gray);font-size:15px;line-height:1.55}
+  @media (max-width:900px){.gcard.wide{display:block}}
+  @media (max-width:767px){.gcards{grid-template-columns:1fr;gap:16px;margin-top:36px}}
   /* revelar ao rolar (igual Angra) */
   .js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js-anim .bl{opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
@@ -408,6 +427,7 @@
     <div class="feats" aria-label="Recursos do app">
       <span>Meus cursos</span><span>Plano de estudos</span><span>Banco de questões</span><span>Flashcards</span><span>Discursiva</span><span>Fale com o mentor</span><span>Desempenho</span><span>Pontuação</span>
     </div>
+    <div class="gcards" id="gcards"></div>
   </div>
 </section>
 
@@ -556,6 +576,22 @@ document.querySelectorAll(".ir-preco").forEach(a => a.addEventListener("click", 
   alvo.scrollIntoView({behavior: reduz ? "auto" : "smooth", block: "center"});
   alvo.classList.remove("pisca-preco"); void alvo.offsetWidth; alvo.classList.add("pisca-preco");
 }));
+/* ---------- demonstrações do app (vídeos curtos em loop, iguais aos do Angra) ---------- */
+(function(){
+  const GIFS = [
+    {f:"02.mp4", tag:"Planejamento", t:"Plano de Estudos", d:"Escolha seu modo de estudo e receba um cronograma personalizado de acordo com o seu tempo, nível e objetivos."},
+    {f:"03.mp4", tag:"Questões", t:"Banco de Questões", d:"Questões com comentários dos professores, no padrão das bancas de segurança pública."},
+    {f:"04.mp4", tag:"Aulas + Revisão", t:"Aulas e Flashcards", d:"Assista às videoaulas e revise na hora com flashcards de repetição espaçada."},
+    {f:"05.mp4", tag:"Mentoria", t:"Fale com o Mentor", d:"Envie suas dúvidas direto para a equipe de mentores e acompanhe todas as respostas."},
+    {f:"06.mp4", tag:"Acompanhamento", t:"Painel de Desempenho", d:"Acertos, conteúdos concluídos e tempo de estudo: veja exatamente onde estão seus pontos fracos."},
+    {f:"07.mp4", tag:"Gamificação", t:"Sistema de Pontuação", d:"Ganhe pontos a cada meta cumprida, suba de nível e mantenha a constância até a prova."},
+    {f:"08.mp4", wide:1, tag:"Área de membros", t:"Tudo em um só lugar", d:"Cursos, plano de estudos, questões, flashcards e mentoria reunidos em um app só."}
+  ];
+  const box = document.getElementById("gcards"); if (!box) return;
+  box.innerHTML = GIFS.map((g,i)=>'<article class="gcard'+(g.wide?' wide':'')+'"><div class="gmedia"><video class="lv" data-src="'+VIDEO_BASE+g.f+'" muted loop playsinline preload="none" aria-label="'+g.t+'"></video><span class="live">DEMONSTRAÇÃO</span></div><div class="gbody"><div class="gmeta"><span>'+g.tag+'</span><span>'+String(i+1).padStart(2,"0")+' / '+String(GIFS.length).padStart(2,"0")+'</span></div><h3>'+g.t+'</h3><p>'+g.d+'</p></div></article>').join("");
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting){ if (!v.src) v.src = v.dataset.src; v.play().catch(()=>{}); } else if (v.src) v.pause(); }), {rootMargin:"300px 0px"});
+  box.querySelectorAll("video.lv").forEach(v => vio.observe(v));
+})();
 /* ---------- notebook abrindo com o app (seção "por dentro") ---------- */
 (function(){
   const lap = document.getElementById("laptop"); if (!lap) return;
