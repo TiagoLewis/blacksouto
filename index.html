@@ -102,7 +102,7 @@
   /* ============ OS 7 CURSOS (estilo captação Angra, versão Black) ============ */
   .recebe{position:relative;padding:90px 0 100px;overflow:hidden;background:var(--bg);border-top:1px solid #1e1d1a}
   .mural{position:absolute;inset:-120px -40px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;opacity:.55;z-index:0;filter:blur(4px)}
-  .col{display:grid;gap:14px;align-content:start;will-change:transform}
+  .col{display:grid;gap:14px;align-content:start}
   .col:nth-child(even){margin-top:-110px}
   .post{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#101219;border:1px solid rgba(255,255,255,.04)}
   .post>img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) brightness(.6)}
@@ -117,6 +117,8 @@
   .veil{position:absolute;inset:0;z-index:1;pointer-events:none;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
     background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(13,15,18,.9),rgba(13,15,18,.72)),linear-gradient(180deg,var(--bg) 0%,transparent 14%,transparent 86%,var(--bg) 100%)}
   .c{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 24px}
+  .recebe .c{transform:translateZ(0)}
+  .mural{pointer-events:none;contain:strict}
   .tit{text-align:center;font:500 clamp(32px,4vw,50px)/1.08 var(--f);letter-spacing:-.04em}
   .dgw{color:#e9e9ed}
   .dgb{background:var(--grad2);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -564,7 +566,7 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 })();
 /* ---------- título do professor preenchendo + parallax do mural ---------- */
 (function(){
-  const s1 = document.querySelector(".selecionado.s1"), s2 = document.querySelector(".selecionado.s2"), par = document.querySelectorAll("[data-speed]");
+  const s1 = document.querySelector(".selecionado.s1"), s2 = document.querySelector(".selecionado.s2"), par = [];
   function frame(){
     const vh = innerHeight, r = s1.getBoundingClientRect();
     let p = (vh - r.top)/(vh*.55); p = Math.max(0, Math.min(1, p));
