@@ -234,7 +234,7 @@
   .hero-box .sub{margin-top:1.2cqw;font-size:max(12px,1.02cqw);line-height:1.45;max-width:none}
   .selos-hero{display:flex;flex-wrap:wrap;align-items:center}
   .selos-hero img{width:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
-  .hero-box .selos-hero{margin-top:1.4cqw;gap:.55cqw}
+  .hero-box .selos-hero{margin-top:1.4cqw;gap:.55cqw;flex-wrap:nowrap}
   .hero-box .selos-hero img{height:2.35cqw}
   .hero-box .selos-hero img:first-child{height:3cqw}
   .hero-box .preco-hero{margin-top:1.5cqw;padding:.9cqw 1.3cqw;border-radius:.7cqw;gap:.15cqw}
@@ -262,9 +262,9 @@
     .hero-box h1{margin-top:12px;font-size:clamp(27px,7.6vw,40px);line-height:1.08}
     .hero-box h1 .g{margin-top:.2em}
     .hero-box .sub{margin-top:14px;font-size:15.5px}
-    .hero-box .selos-hero{margin-top:18px;gap:6px}
-    .hero-box .selos-hero img{height:30px}
-    .hero-box .selos-hero img:first-child{height:38px}
+    .hero-box .selos-hero{margin-top:18px;gap:5px;flex-wrap:nowrap;max-width:420px}
+    .hero-box .selos-hero img{flex:1 1 0;min-width:0;height:auto;max-height:34px;object-fit:contain}
+    .hero-box .selos-hero img:first-child{flex-grow:1.25;height:auto;max-height:40px}
     .hero-box .preco-hero{display:grid;margin-top:18px;padding:14px 18px;border-radius:10px}
     .hero-box .preco-hero small{font-size:11px}.hero-box .preco-hero b{font-size:38px}.hero-box .preco-hero span{font-size:13px}
     .hero-box .cta{margin-top:22px}
@@ -274,7 +274,7 @@
     .hero-nome{right:18px;bottom:auto;top:calc(min(78svh, 92.3vw) - 150px)}
     .hero-nome b{font-size:15px}.hero-nome span{font-size:12px}
   }
-  @media (max-width:379px){.hero-box .selos-hero{gap:4px}.hero-box .selos-hero img{height:26px}.hero-box .selos-hero img:first-child{height:33px}}
+  @media (max-width:379px){.hero-box .selos-hero{gap:3px}}
 
   /* mentores */
   .mentores{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
@@ -423,7 +423,7 @@
       <p class="etq"><i></i>Black Friday · Assinatura anual</p>
       <h1>Chegou a Black Friday para quem leva a aprovação a sério. <span class="g">Todos os cursos + o app do Instituto Souto por 1 ano</span></h1>
       <p class="sub">Uma assinatura anual com <b>todos os preparatórios do Prof. Ismael Souto</b>, para as Polícias Militares do Sudeste e as Guardas Municipais do RJ, e acesso ao app de estudos durante 12 meses.</p>
-      <div class="selos-hero" role="img" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/selo-pmerj.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmmg.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmes.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-angra.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-queimados.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-marica.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gc-petropolis.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"></div>
+      <div class="selos-hero" role="img" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/selo-pmerj.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmmg.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmes.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-angra.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-queimados.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-marica.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gc-petropolis.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-italva.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"></div>
       <div class="preco-hero"><small>Assinatura anual</small><b>R$&nbsp;797</b><span>todos os cursos + app · 12 meses</span></div>
       <div class="cta">
         <div class="btn-wrap"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
@@ -452,6 +452,7 @@
         <li style="--i:6"><img src="img/selo-pmes.webp" width="40" height="40" alt="Brasão PMES" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMES</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:6"><img src="img/selo-gc-petropolis.webp" width="40" height="40" alt="Brasão Guarda Civil de Petrópolis" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>Guarda Civil de Petrópolis</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><img src="img/selo-gcm-saquarema.webp" width="40" height="40" alt="Brasão GCM Saquarema" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Saquarema</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><img src="img/selo-gcm-italva.webp" width="40" height="40" alt="Brasão GCM Italva" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Italva</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
 
         <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Preparatórios</small>Todos os outros cursos do Prof. Ismael</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
