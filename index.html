@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Black Friday Souto · Assinatura anual: todos os cursos + app por R$ 797 | Prof. Ismael Souto</title>
-<meta name="description" content="Assinatura anual Black Friday do Instituto Souto: todos os cursos do Prof. Ismael Souto (Polícias Militares do Sudeste e Guardas Municipais do RJ) e acesso ao app de estudos por 12 meses, por R$ 797.">
+<title>Assinatura Premium Anual · Todas as PMs do Sudeste e Guardas do RJ por 1 ano | Prof. Ismael Souto</title>
+<meta name="description" content="Assinatura Premium Anual do Instituto Souto: todos os cursos das Polícias Militares do Sudeste e das Guardas Municipais do RJ, inclusive os que forem lançados, por 1 ano. Preço de Black Friday: R$ 797 no Pix ou R$ 997 no cartão.">
 <meta name="theme-color" content="#0d0f12">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Black Friday Souto: todos os cursos + app por 1 ano, por R$ 797">
-<meta property="og:description" content="Assinatura anual com todos os preparatórios do Prof. Ismael Souto e o app do Instituto Souto.">
-<meta property="og:image" content="img/compartilhar.jpg">
+<meta property="og:title" content="Assinatura Premium Anual: todas as PMs do Sudeste e Guardas do RJ por 1 ano">
+<meta property="og:description" content="Um só acesso, todos os cursos e todos os benefícios por 1 ano. Preço de Black Friday: R$ 797 no Pix.">
+<meta property="og:url" content="https://blacksouto.institutosouto.com.br/">
+<meta property="og:image" content="https://blacksouto.institutosouto.com.br/img/compartilhar.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
 <link rel="icon" href="img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="100vw" media="(min-width:900px)" fetchpriority="high">
@@ -39,6 +42,7 @@
   @supports (overflow:clip){html,body{overflow-x:clip}}
   button,a{touch-action:manipulation}
   body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.5 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  @supports (overflow:clip){body{overflow-x:clip}}
   img{max-width:100%;height:auto;display:block}
   h1,h2,h3,p,ul{margin:0}
   button,input{font:inherit;color:inherit}
@@ -408,38 +412,213 @@
   @media (max-width:1000px){.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;scrollbar-width:none;margin-left:-24px;margin-right:-24px;padding:4px 24px 8px}.phones::-webkit-scrollbar{display:none}.phone{flex:none;width:min(42vw,180px);scroll-snap-align:start}.deps{grid-template-columns:1fr}}
   @media (max-width:899px){.provas{padding:70px 0 64px}.marq img{width:150px;height:188px}}
   @media (prefers-reduced-motion:reduce){.marq-t{animation:none}}
+
+  /* ============ ASSINATURA PREMIUM: aviso vermelho, oportunidades, benefícios, contas, garantia ============ */
+  :root{--red:#ff2d2d;--red-dk:#c40f0f}
+  .bf-bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:linear-gradient(90deg,#b80d0d,#ff2d2d 50%,#b80d0d);color:#fff;text-align:center;font:600 14px/1.3 var(--f);letter-spacing:.01em;box-shadow:0 6px 20px -8px rgba(255,45,45,.7)}
+  .bf-bar b{font-weight:800}
+  .bf-bar .tag{display:inline-flex;align-items:center;gap:7px;padding:4px 10px;border-radius:99px;background:#fff;color:var(--red-dk);font:800 11.5px/1 var(--f);letter-spacing:.12em;text-transform:uppercase}
+  .bf-bar .tag i{width:7px;height:7px;border-radius:50%;background:var(--red);animation:vivoR 1.4s ease-out infinite}
+  @keyframes vivoR{0%{box-shadow:0 0 0 0 rgba(255,45,45,.7)}70%,100%{box-shadow:0 0 0 7px rgba(255,45,45,0)}}
+  .bf-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+  @media (max-width:600px){.bf-bar{font-size:12.5px;padding:8px 12px;gap:4px 8px}.bf-bar .so-d,.bf-bar a{display:none}.faixa .num-aprov{flex-wrap:nowrap;gap:10px}.faixa .num-aprov b{font-size:26px}.faixa .num-aprov span{font-size:10px;letter-spacing:.08em}}
+  .preco-hero .de{font-size:13px;color:var(--txt3)}.preco-hero .de s{color:var(--txt2)}
+  .preco-hero .cartao{font-size:14px;color:var(--txt)}.preco-hero .cartao b{font-size:inherit;color:var(--txt);font-weight:700;letter-spacing:0}
+  .selo-bf{display:inline-flex;align-items:center;gap:6px;justify-self:start;margin-top:4px;padding:5px 10px;border-radius:6px;background:var(--red);color:#fff;font:800 11px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;box-shadow:0 6px 16px -6px rgba(255,45,45,.8)}
+  .hero-box .preco-hero .de,.hero-box .preco-hero .cartao{font-size:max(11px,.82cqw)}
+  .hero-box .selo-bf{font-size:max(9px,.62cqw);padding:.35cqw .7cqw}
+  @media (max-width:899px){.hero-box .preco-hero .de,.hero-box .preco-hero .cartao{font-size:14px}.hero-box .selo-bf{font-size:11px;padding:5px 10px}}
+  .prova-hero{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px;color:var(--txt2)}
+  .prova-hero .av{display:flex}.prova-hero .av img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid #0d0f12;margin-left:-8px}.prova-hero .av img:first-child{margin-left:0}
+  .prova-hero b{color:var(--gold)}
+  .hero-box .prova-hero{margin-top:.9cqw;font-size:max(11px,.78cqw)}
+  @media (max-width:899px){.hero-box .prova-hero{margin-top:14px;font-size:13px}}
+  /* faixa de números + formaturas logo depois do hero */
+  .faixa{padding:40px 0 10px;background:var(--bg);border-top:1px solid #1e1d1a}
+  .faixa .etq{justify-content:center}
+  .faixa .tit{font-size:clamp(26px,3.2vw,40px);margin-top:14px}
+  .faixa .marq{margin-top:30px}
+  /* oportunidades */
+  .opor{padding:90px 0 80px;background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(255,198,74,.07),transparent 70%),var(--bg);border-top:1px solid #1e1d1a}
+  .opor .etq{justify-content:center}
+  .opor .tit{margin-top:14px}
+  .op-sub{margin:44px 0 16px;font:700 12px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--txt3);text-align:center}
+  .op-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .op{position:relative;padding:22px 20px 20px;border-radius:16px;background:linear-gradient(180deg,#14161b,#0d0f13);border:1px solid rgba(255,255,255,.08)}
+  .op.aberto{border-color:rgba(37,211,102,.35)}
+  .op .st{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:99px;font:700 10.5px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;background:rgba(255,198,74,.12);color:var(--gold)}
+  .op.aberto .st{background:rgba(37,211,102,.14);color:#3ee07f}
+  .op.aberto .st::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ee07f}
+  .op h3{margin-top:12px;font:700 20px/1.15 var(--f);letter-spacing:-.02em}
+  .op .big{display:block;margin-top:10px;font:800 30px/1 var(--f);letter-spacing:-.03em;color:var(--gold)}
+  .op p{margin-top:8px;font-size:14.5px;line-height:1.5;color:var(--gray)}
+  .op p b{color:var(--txt);font-weight:600}
+  .op-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .op-mini div{padding:14px 16px;border-radius:12px;background:#111318;border:1px solid rgba(255,255,255,.07);font-size:14px;color:var(--gray)}
+  .op-mini b{display:block;margin-bottom:3px;font-size:16px;color:var(--txt)}
+  .op-call{margin:40px auto 0;max-width:720px;padding:20px 24px;border-radius:14px;text-align:center;font-size:clamp(17px,1.9vw,21px);line-height:1.45;color:#e9e9ed;background:linear-gradient(135deg,rgba(255,198,74,.1),rgba(255,198,74,.02));border:1px solid rgba(255,198,74,.3)}
+  .op-call b{color:var(--gold)}
+  @media (max-width:900px){.op-grid{grid-template-columns:1fr}.op-mini{grid-template-columns:1fr 1fr}}
+  @media (max-width:767px){.opor{padding:64px 0 60px}}
+  /* preço do bloco */
+  .preco-bloq .linha-bf{flex-basis:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:10px;background:rgba(255,45,45,.12);border:1px solid rgba(255,45,45,.55);color:#ff6b6b;font:700 14px/1.35 var(--f);text-align:center}
+  .preco-bloq .linha-bf i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--red);animation:vivoR 1.4s ease-out infinite}
+  .pb-valor .de{font-size:15px;color:var(--txt3)}.pb-valor .de s{color:var(--txt2)}
+  .pb-valor .pix{font:700 12px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:#3ee07f}
+  .pb-valor .cartao{font-size:16px;color:var(--txt2)}.pb-valor .cartao b{color:var(--txt)}
+  /* benefícios */
+  .benef{padding:90px 0;background:var(--bg);border-top:1px solid #1e1d1a}
+  .benef .etq{justify-content:center}
+  .benef .tit{margin-top:14px}
+  .bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+  .bitem{display:flex;gap:14px;padding:18px;border-radius:14px;background:#111318;border:1px solid rgba(255,255,255,.07);transition:border-color .3s,transform .3s}
+  .bitem:hover{border-color:rgba(255,198,74,.4);transform:translateY(-3px)}
+  .bitem .ico{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:11px;color:var(--gold);background:rgba(255,198,74,.08);border:1px solid rgba(255,198,74,.25)}
+  .bitem h3{font:700 16px/1.25 var(--f);letter-spacing:-.01em}
+  .bitem p{margin-top:4px;font-size:14px;line-height:1.45;color:var(--gray)}
+  .bitem.dest{border-color:rgba(255,198,74,.45);background:linear-gradient(135deg,rgba(255,198,74,.1),#111318 60%)}
+  @media (max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.bgrid{grid-template-columns:1fr;gap:10px;margin-top:32px}.benef{padding:64px 0}}
+  /* guardas: parede de fotos */
+  .gm-wall{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:40px}
+  .gm-wall img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid rgba(255,198,74,.16)}
+  @media (max-width:900px){.gm-wall{grid-template-columns:repeat(4,1fr)}.gm-wall img:nth-child(n+13){display:none}}
+  @media (max-width:520px){.gm-wall{grid-template-columns:repeat(3,1fr);gap:6px}.gm-wall img{border-radius:8px}.gm-wall img:nth-child(n+13){display:block}}
+  .sub-tit2{margin-top:80px;text-align:center;font:500 clamp(26px,3.2vw,40px)/1.1 var(--f);letter-spacing:-.035em}
+  /* faça as contas + garantia + oferta final */
+  .final{padding:90px 0 100px;background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(255,45,45,.12),transparent 70%),var(--bg);border-top:1px solid #1e1d1a}
+  .contas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+  .contas div{padding:24px 20px;border-radius:16px;text-align:center;background:#111318;border:1px solid rgba(255,255,255,.08)}
+  .contas b{display:block;font:800 clamp(34px,4vw,46px)/1 var(--f);letter-spacing:-.04em;color:var(--gold)}
+  .contas span{display:block;margin-top:6px;font:700 12px/1.2 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--txt)}
+  .contas p{margin-top:10px;font-size:14px;line-height:1.45;color:var(--gray)}
+  .oferta{max-width:640px;margin:48px auto 0;padding:30px clamp(20px,4vw,40px);border-radius:20px;text-align:center;background:linear-gradient(180deg,rgba(28,24,18,.94),rgba(15,14,11,.95));border:1px solid rgba(255,198,74,.35);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .oferta .selo-bf{margin:0 auto}
+  .oferta h3{margin-top:14px;font:700 clamp(22px,2.6vw,30px)/1.15 var(--f);letter-spacing:-.03em}
+  .oferta .de{margin-top:14px;font-size:16px;color:var(--txt3)}.oferta .de s{color:var(--txt2)}
+  .oferta .preco-final{margin-top:6px}
+  .oferta .pix{display:block;margin-top:6px;font:700 12px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:#3ee07f}
+  .oferta .cartao{margin-top:10px;font-size:17px;color:var(--txt2)}.oferta .cartao b{color:var(--txt)}
+  .oferta .btn-wrap{margin-top:24px}
+  .garantia{display:flex;align-items:center;gap:16px;max-width:640px;margin:22px auto 0;padding:18px 20px;border-radius:14px;background:#111318;border:1px solid rgba(37,211,102,.3);text-align:left}
+  .garantia .gs{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:rgba(37,211,102,.12);border:2px solid #25d366;color:#3ee07f;font:800 20px/1 var(--f);text-align:center}
+  .garantia .gs small{display:block;font-size:8.5px;letter-spacing:.1em}
+  .garantia p{font-size:14.5px;line-height:1.5;color:var(--txt2)}.garantia p b{color:var(--txt)}
+  @media (max-width:767px){.contas{grid-template-columns:1fr}.final{padding:64px 0 72px}}
 </style>
 </head>
 <body>
+<!-- ============ AVISO VERMELHO: PREÇO DE BLACK FRIDAY ============ -->
+<div class="bf-bar" role="note"><span class="tag"><i></i>Preço de Black Friday</span><span>Assinatura Premium Anual por <b>R$&nbsp;797 no Pix</b> ou <b>R$&nbsp;997 no cartão</b><span class="so-d"> · valor por tempo limitado</span></span><a href="#preco" class="ir-preco">Garantir</a></div>
 <!-- ============ HERO ============ -->
-<section class="hero-shell" aria-label="Black Friday Souto">
+<section class="hero-shell" aria-label="Assinatura Premium Anual">
 <div class="hero-box">
 <picture class="hero-bg">
   <source media="(max-width:899px)" srcset="img/hero-m-480.webp 480w, img/hero-m-640.webp 640w, img/hero-m-800.webp 800w" sizes="100vw" width="1040" height="960">
   <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Prof. Ismael Souto, especialista em carreiras policiais" fetchpriority="high">
 </picture>
-<header class="top"><img class="logo" src="img/black-friday-240.webp" srcset="img/black-friday-240.webp 240w, img/black-friday-360.webp 360w" sizes="120px" width="240" height="89" alt="Black Friday Instituto Souto"></header>
+<header class="top"><img class="logo" src="img/logo-souto.webp" width="320" height="127" alt="Instituto Souto"></header>
 <main class="main">
-      <p class="etq"><i></i>Black Friday · Assinatura anual</p>
-      <h1>Chegou a Black Friday para quem leva a aprovação a sério. <span class="g">Todos os cursos + o app do Instituto Souto por 1 ano</span></h1>
-      <p class="sub">Uma assinatura anual com <b>todos os preparatórios do Prof. Ismael Souto</b>, para as Polícias Militares do Sudeste e as Guardas Municipais do RJ, e acesso ao app de estudos durante 12 meses.</p>
+      <p class="etq"><i></i>Assinatura Premium Anual</p>
+      <h1>Todas as PMs do Sudeste e as Guardas do RJ. <span class="g">Um só acesso, durante 1 ano inteiro.</span></h1>
+      <p class="sub">Com a <b>Assinatura Premium Anual</b> você estuda para <b>todos os concursos de Polícia Militar do Sudeste e de Guarda Municipal do Estado do Rio</b>, com todos os benefícios dos cursos. Saiu edital no meio do ano? <b>Você já está dentro</b>, sem pagar outro curso.</p>
       <div class="selos-hero" role="img" aria-label="Polícias Militares do Sudeste e Guardas Municipais do RJ"><img src="img/selo-pmerj.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pm-sao-paulo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmmg.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-pmes.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-angra.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-queimados.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-marica.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gm-sao-goncalo.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gc-petropolis.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-saquarema.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"><img src="img/selo-gcm-italva.webp" alt="" width="40" height="44" decoding="async" fetchpriority="low"></div>
-      <div class="preco-hero"><small>Assinatura anual</small><b>R$&nbsp;797</b><span>todos os cursos + app · 12 meses</span></div>
+      <div class="preco-hero"><span class="selo-bf">Preço de Black Friday</span><span class="de">de <s>R$&nbsp;3.970</s> por</span><b>R$&nbsp;797 <small style="font-size:.32em;letter-spacing:.12em;color:#3ee07f">NO PIX</small></b><span class="cartao">ou <b>R$&nbsp;997 no cartão</b></span></div>
       <div class="cta">
-        <div class="btn-wrap"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero minha assinatura anual</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
-        <p class="note"><i></i>12 meses de acesso a todos os cursos e ao app</p>
+        <div class="btn-wrap"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero a Assinatura Premium</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+        <p class="note"><i></i>1 ano de acesso · cursos novos inclusos · garantia de 7 dias</p>
+        <div class="prova-hero"><span class="av"><img src="img/aprovado-1.webp" alt="" width="30" height="30"><img src="img/aprovado-2.webp" alt="" width="30" height="30"><img src="img/gm-aprovado-3.webp" alt="" width="30" height="30"><img src="img/aprovado-3.webp" alt="" width="30" height="30"></span><span><b>+4.000 alunos aprovados</b> com o Prof. Ismael</span></div>
       </div>
     </main>
 <p class="hero-nome"><b>Prof. Ismael Souto</b><span>Especialista em carreiras policiais</span></p>
 </div>
 </section>
-<!-- ============ OS 7 CURSOS ============ -->
+<!-- ============ PROVA SOCIAL LOGO NO INÍCIO ============ -->
+<section class="faixa" aria-labelledby="t-faixa">
+  <div class="c">
+    <p class="etq rv"><i></i>Somos líderes em aprovações na PMERJ<i></i></p>
+    <h2 class="tit rv" id="t-faixa"><span class="dgw">Mais de 4.000 alunos aprovados.</span> <span class="dgb">A próxima farda pode ser a sua.</span></h2>
+    <div class="num-aprov rv dl1">
+      <div><b>+4.000</b><span>alunos aprovados</span></div>
+      <div><b>Líder</b><span>em aprovações na PMERJ</span></div>
+      <div><b>Líder</b><span>também nas Guardas do RJ</span></div>
+    </div>
+  </div>
+  <div class="marq" role="img" aria-label="Fotos de formaturas de alunos aprovados do Instituto Souto"><div class="marq-t" id="marq"></div></div>
+</section>
+
+<!-- ============ OPORTUNIDADES ============ -->
+<section class="opor" aria-labelledby="t-opor">
+  <div class="c">
+    <p class="etq rv"><i></i>Oportunidades abertas e a caminho<i></i></p>
+    <h2 class="tit rv" id="t-opor"><span class="dgw">Nunca teve tanto concurso de farda</span> <span class="dgb">ao mesmo tempo.</span></h2>
+    <p class="sub2 rv dl1">Com a assinatura, você não precisa escolher um só. Estuda para os que estão abertos agora e já fica pronto para os próximos.</p>
+
+    <p class="op-sub">Polícia Militar</p>
+    <div class="op-grid">
+      <article class="op rv"><span class="st">Edital a caminho</span><h3>PMERJ Soldado</h3><span class="big">17 mil vagas</span><p><b>Sem limite de idade</b> e o <b>último concurso de nível médio</b>: depois dele, a PM passa a exigir nível superior.</p></article>
+      <article class="op aberto rv dl1"><span class="st">Inscrições abertas</span><h3>PMESP Soldado</h3><span class="big">2.000 vagas</span><p>Salário inicial de <b>R$ 5.482,51</b>. Inscrições <b>até 22/12/2026</b>, prova em 28/02/2027 (Vunesp).</p></article>
+      <article class="op rv dl2"><span class="st">Edital até o início de 2027</span><h3>PMMG Soldado</h3><span class="big">2.500 vagas</span><p>Concurso confirmado pelo governador. Salário inicial de <b>R$ 4.360,83</b> no último edital.</p></article>
+    </div>
+
+    <p class="op-sub">Guardas Municipais do RJ · editais abertos</p>
+    <div class="op-grid">
+      <article class="op aberto rv"><span class="st">Inscrições abertas</span><h3>GM São Gonçalo</h3><span class="big">600 vagas</span><p>100 imediatas + 500 CR. Até <b>R$ 5.124,76</b>. Inscrições <b>até 15/12/2026</b> (Selecon).</p></article>
+      <article class="op aberto rv dl1"><span class="st">Inscrições abertas</span><h3>GCM Angra dos Reis</h3><span class="big">450 vagas</span><p>200 imediatas + 250 CR. Até <b>R$ 5.033,95</b>. Inscrições <b>até 21/12/2026</b> (IDIB).</p></article>
+      <article class="op aberto rv dl2"><span class="st">Inscrições abertas</span><h3>GCM Italva</h3><span class="big">137 vagas</span><p>Vagas no concurso (vários cargos). Inscrições <b>até 16/12/2026</b> (Instituto Ação).</p></article>
+    </div>
+
+    <p class="op-sub">Próximos editais de Guarda</p>
+    <div class="op-mini rv">
+      <div><b>Maricá</b>Até 400 vagas · edital em elaboração</div>
+      <div><b>Petrópolis</b>110 vagas · previsto para o início de 2027</div>
+      <div><b>Queimados</b>Até 80 vagas · banca IAN contratada</div>
+      <div><b>Saquarema</b>100 vagas · banca IBAM contratada</div>
+      <div><b>Resende</b>30 vagas · banca IGECS contratada</div>
+      <div><b>Rio das Ostras</b>Concurso previsto para 2027</div>
+    </div>
+
+    <p class="op-call rv">As provas de São Gonçalo, Angra e Italva são <b>no mesmo dia: 24/01/2027</b>. Com a Assinatura Premium Anual, você estuda para todas. E se sair um edital novo durante o ano, <b>você já está dentro</b>.</p>
+  </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="benef" aria-labelledby="t-benef">
+  <div class="c">
+    <p class="etq rv"><i></i>Tudo o que você recebe<i></i></p>
+    <h2 class="tit rv" id="t-benef"><span class="dgw">Você só precisa estudar.</span> <span class="dgb">O resto é com a gente.</span></h2>
+    <p class="sub2 rv dl1">O plano diz o que estudar, as metas dizem quanto e os relatórios mostram a sua evolução. Do primeiro dia até a aprovação.</p>
+    <div class="bgrid">
+      <article class="bitem rv dest"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><div><h3>Todos os cursos</h3><p>Os atuais e os que forem lançados durante a assinatura.</p></div></article>
+      <article class="bitem rv dest dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20.5V16h-4.5"/></svg></span><div><h3>Atualização pós-edital</h3><p>Conteúdo ajustado ao edital, garantido.</p></div></article>
+      <article class="bitem rv dest dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><h3>Plano de estudos individualizado</h3><p>Personalizado conforme a sua rotina e o seu conhecimento.</p></div></article>
+      <article class="bitem rv"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11"/></svg></span><div><h3>Aulas teóricas atualizadas</h3><p>Todo o conteúdo explicado do zero.</p></div></article>
+      <article class="bitem rv dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg></span><div><h3>Aulas de exercícios</h3><p>Resolução de questões no estilo da banca.</p></div></article>
+      <article class="bitem rv dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><div><h3>Hackeando a Banca</h3><p>Indicação dos assuntos mais importantes.</p></div></article>
+      <article class="bitem rv"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><div><h3>Metas diárias</h3><p>Você sabe exatamente o que fazer hoje.</p></div></article>
+      <article class="bitem rv dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2.5 21 6.5l-4 4"/><path d="M3 11.5v-1a4 4 0 0 1 4-4h14"/><path d="m7 21.5-4-4 4-4"/><path d="M21 12.5v1a4 4 0 0 1-4 4H3"/></svg></span><div><h3>Ciclos de revisão</h3><p>Para não esquecer o que já estudou.</p></div></article>
+      <article class="bitem rv dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span><div><h3>Relatórios de desempenho</h3><p>Avaliação contínua da sua evolução.</p></div></article>
+      <article class="bitem rv"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13"/><path d="M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><div><h3>Banco de questões</h3><p>Treino ilimitado, assunto por assunto.</p></div></article>
+      <article class="bitem rv dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="18" rx="2"/><path d="M9 3.5h6v3H9z"/><path d="m9 13 2 2 4-4"/></svg></span><div><h3>Simulados</h3><p>No formato da prova, para treinar sob pressão.</p></div></article>
+      <article class="bitem rv dest dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M14 3.5v5h5"/><path d="m9 14.5 2 2 4-4"/></svg></span><div><h3>Correção individualizada da redação</h3><p>Seu texto corrigido, com orientação para evoluir.</p></div></article>
+      <article class="bitem rv dest"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg></span><div><h3>Mentoria em grupo pelo Google Meet</h3><p>Encontros ao vivo para ajustar a rota de estudos.</p></div></article>
+      <article class="bitem rv dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/></svg></span><div><h3>Fale com o Mentor</h3><p>Área exclusiva para tirar as suas dúvidas.</p></div></article>
+      <article class="bitem rv dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.5 9.5 5-9.5 5-9.5-5z"/><path d="m2.5 12 9.5 5 9.5-5"/><path d="m2.5 16.5 9.5 5 9.5-5"/></svg></span><div><h3>Flash cards e mapas mentais</h3><p>Revisão rápida e visual de cada aula.</p></div></article>
+      <article class="bitem rv"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M21.5 20c0-2.8-1.6-4.9-4-5.7"/></svg></span><div><h3>Comunidade no WhatsApp</h3><p>Estude junto com quem tem o mesmo objetivo.</p></div></article>
+      <article class="bitem rv dl1"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><div><h3>Plataforma de estudos</h3><p>Tudo num lugar só, no celular ou no computador.</p></div></article>
+      <article class="bitem rv dl2"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 5.5v6c0 5 3.3 8.6 7.5 10 4.2-1.4 7.5-5 7.5-10v-6z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></svg></span><div><h3>Garantia de 7 dias</h3><p>Se não gostar, você tem 7 dias para pedir o seu dinheiro de volta.</p></div></article>
+    </div>
+    <div class="recebe-cta" style="display:flex;justify-content:center;margin-top:44px"><div class="btn-wrap rv"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero todos esses benefícios</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div></div>
+  </div>
+</section>
+
+<!-- ============ CURSOS INCLUSOS + PREÇO ============ -->
 <section class="recebe" aria-labelledby="t-cursos">
   <div class="mural" id="mural" aria-hidden="true"></div>
   <div class="veil" aria-hidden="true"></div>
   <div class="c">
-    <h2 class="tit rv" id="t-cursos"><span class="dgw">Tudo o que está incluso na</span> <span class="dgb">assinatura anual:</span></h2>
-    <p class="sub2 rv dl1">Todos os cursos do Prof. Ismael Souto e o app do Instituto Souto, liberados por 12 meses.</p>
+    <h2 class="tit rv" id="t-cursos"><span class="dgw">Tudo o que está incluso na</span> <span class="dgb">Assinatura Premium Anual:</span></h2>
+    <p class="sub2 rv dl1">Todas as Polícias Militares do Sudeste e todas as Guardas Municipais do Estado do Rio, com todos os benefícios, liberados por 1 ano.</p>
     <div class="lista-oferta">
       <ul>
         <li style="--i:0"><img src="img/selo-pmerj.webp" width="40" height="40" alt="Brasão PMERJ" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>PMERJ</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
@@ -454,22 +633,23 @@
         <li style="--i:8"><img src="img/selo-gcm-saquarema.webp" width="40" height="40" alt="Brasão GCM Saquarema" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Saquarema</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><img src="img/selo-gcm-italva.webp" width="40" height="40" alt="Brasão GCM Italva" loading="lazy" decoding="async"><span class="nm"><small>Preparatório</small>GCM Italva</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
 
-        <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Preparatórios</small>Todos os outros cursos do Prof. Ismael</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg></span></span><span class="nm"><small>Bônus</small>Correção de redação</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/></svg></span></span><span class="nm"><small>Mentoria</small>Fale com o mentor</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="3.5" y="3.5" width="17" height="17" rx="3"/></svg></span></span><span class="nm"><small>Prática</small>Banco de questões comentadas</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span></span><span class="nm"><small>Estratégia</small>Plano de estudos e painel de desempenho</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
-        <li style="--i:9"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span></span><span class="nm"><small>Acesso</small>12 meses de acesso</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Cursos novos</small>Todo curso lançado durante a sua assinatura</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>Plataforma</small>App de estudos do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg></span></span><span class="nm"><small>Redação</small>Correção individualizada da redação</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/></svg></span></span><span class="nm"><small>Mentoria</small>Mentoria em grupo e Fale com o Mentor</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="3.5" y="3.5" width="17" height="17" rx="3"/></svg></span></span><span class="nm"><small>Prática</small>Banco de questões, simulados e Hackeando a Banca</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span></span><span class="nm"><small>Estratégia</small>Plano individualizado, metas e relatórios</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:9"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span></span><span class="nm"><small>Acesso</small>1 ano de acesso + garantia de 7 dias</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
       </ul>
       <div class="preco-bloq" id="preco">
-        <div class="pb-txt"><small>Black Friday · Assinatura anual</small><strong>Tudo isso por</strong></div>
-        <div class="pb-valor"><span class="preco-final">R$&nbsp;797</span><span class="cadeado">Todos os cursos + app · 12 meses</span></div>
+        <p class="linha-bf"><i></i>Estamos com preço de Black Friday: R$ 797 no Pix ou R$ 997 no cartão</p>
+        <div class="pb-txt"><small>Assinatura Premium Anual</small><strong>Tudo isso por</strong></div>
+        <div class="pb-valor"><span class="de">de <s>R$&nbsp;3.970</s> por</span><span class="preco-final">R$&nbsp;797</span><span class="pix">à vista no Pix</span><span class="cartao">ou <b>R$&nbsp;997 no cartão</b></span></div>
       </div>
     </div>
     <div class="centro">
-      <p class="nota rv">Uma assinatura, todos os cursos e o app. <b>Garanta o valor de Black Friday.</b></p>
-      <div class="btn-wrap rv dl1"><a class="btn checkout" href="https://pay.hub.la/IVrfsskq7SX36LkzSkJi" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Garantir por R$ 797</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+      <p class="nota rv">Um só acesso para todos os concursos. <b>Garanta enquanto o preço é de Black Friday.</b></p>
+      <div class="btn-wrap rv dl1"><a class="btn checkout" href="https://pay.hub.la/IVrfsskq7SX36LkzSkJi" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero a Assinatura Premium</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
     </div>
   </div>
 </section>
@@ -478,7 +658,7 @@
 <section class="plat" aria-labelledby="t-app">
   <div class="c">
     <h2 class="tit rv" id="t-app"><span class="dgw">O app do Instituto Souto</span> <span class="dgb">por dentro.</span></h2>
-    <p class="sub2 rv dl1">Na assinatura anual você usa o app de estudos do Instituto Souto: aulas, plano de estudos, banco de questões e acompanhamento do seu desempenho, tudo no mesmo lugar.</p>
+    <p class="sub2 rv dl1">Na Assinatura Premium Anual você usa o app de estudos do Instituto Souto: aulas, plano de estudos, banco de questões e acompanhamento do seu desempenho, tudo no mesmo lugar.</p>
   </div>
   <div class="stage-wrap">
     <div class="stage" id="laptop" role="img" aria-label="App do Instituto Souto abrindo em um notebook sobre uma rocha">
@@ -503,18 +683,18 @@
   <div class="c">
     <p class="etq rv"><i></i>Resultado comprovado<i></i></p>
     <h2 class="tit rv" id="t-provas"><span class="dgw">Quem estudou aqui</span> <span class="dgb">está fardado.</span></h2>
-    <p class="sub2 rv dl1">Mais de 4.000 alunos aprovados com o Prof. Ismael Souto. Toque em um vídeo para ouvir o depoimento com som.</p>
+    <p class="sub2 rv dl1">Ouça quem já passou. Toque em um vídeo para ouvir o depoimento com som.</p>
     <div class="phones" id="phones"></div>
     <div class="deps">
       <article class="dcard rv"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>O método focado no edital fez toda a diferença. Eu sabia exatamente o que estudar e cheguei na prova confiante.</p><b>Sd. Suellen Polen</b><small>Aprovada na PMERJ</small></div><img src="img/depo-1.webp" alt="Soldado Suellen Polen na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
       <article class="dcard rv dl1"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>As aulas e as apostilas foram essenciais para a minha rotina. Os professores vão direto ao ponto, sem enrolação.</p><b>Sd. L. Santos</b><small>Aprovado na PMERJ</small></div><img src="img/depo-2.webp" alt="Soldado L. Santos na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
       <article class="dcard rv"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>Eu já tinha reprovado antes. A equipe do Instituto Souto me ajudou a corrigir os erros e focar na banca. O resultado veio!</p><b>Sd. Corecha</b><small>Aprovada na PMERJ</small></div><img src="img/depo-3.webp" alt="Soldado Corecha na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
     </div>
-  </div>
-  <div class="marq" role="img" aria-label="Fotos de formaturas de alunos aprovados do Instituto Souto"><div class="marq-t" id="marq"></div></div>
-  <div class="c">
+    <h3 class="sub-tit2 rv"><span class="dgw">Somos líderes também</span> <span class="dgb">nas Guardas Municipais.</span></h3>
+    <p class="sub2 rv dl1">Alunos do Instituto Souto aprovados e já fardados. A próxima turma pode ser a sua.</p>
+    <div class="gm-wall"><img src="img/gm-aprovado-1.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-2.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-3.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-4.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-5.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-6.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-7.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-8.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-9.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-10.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-11.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-12.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-13.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"><img src="img/gm-aprovado-14.webp" alt="Aluno do Instituto Souto aprovado em Guarda Municipal" width="400" height="500" loading="lazy" decoding="async"></div>
     <div class="centro">
-      <p class="nota rv">A próxima farda pode ser a sua. <b>Comece com a assinatura anual.</b></p>
+      <p class="nota rv">A próxima farda pode ser a sua. <b>Comece com a Assinatura Premium Anual.</b></p>
       <div class="btn-wrap rv dl1"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero ser o próximo aprovado</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
     </div>
   </div>
@@ -531,19 +711,42 @@
       <div class="mentores"><figure class="mentor rv"><img src="img/mentor-1.webp" srcset="img/mentor-1.webp 440w, img/mentor-1-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Ismael Souto, Mentoria de Estudos e Direito" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-2.webp" srcset="img/mentor-2.webp 440w, img/mentor-2-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Sérgio Rodrigues, Constituição Federal" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-3.webp" srcset="img/mentor-3.webp 440w, img/mentor-3-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Kaio Bastos, História" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-4.webp" srcset="img/mentor-4.webp 440w, img/mentor-4-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. André Play, Informática" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-5.webp" srcset="img/mentor-5.webp 440w, img/mentor-5-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Léo Martins, Português" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-6.webp" srcset="img/mentor-6.webp 440w, img/mentor-6-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Vitor Moura, Geografia e Atualidades" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv"><img src="img/mentor-7.webp" srcset="img/mentor-7.webp 440w, img/mentor-7-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Alexandre Monteiro, Matemática e RLM" width="440" height="550" loading="lazy" decoding="async"></figure><figure class="mentor rv dl1"><img src="img/mentor-8.webp" srcset="img/mentor-8.webp 440w, img/mentor-8-720.webp 720w" sizes="(max-width:767px) 46vw, 240px" alt="Prof. Rogério Soares, Constituição Estadual e Legislação" width="440" height="550" loading="lazy" decoding="async"></figure></div>
       <div class="prof-txt">
         <p class="rv">O time é liderado pelo Prof. Ismael Souto, especialista em carreiras policiais e fundador do Instituto Souto. Aprovado para Soldado PM, Oficial PM e Sargento da Aeronáutica, ele sabe na prática o que é estudar para vestir uma farda.</p>
-        <p class="rv dl1">Ao lado dele, professores especialistas em cada matéria do edital: Constituição, Português, Matemática e RLM, Informática, História, Geografia e Legislação. Com a <b>assinatura anual</b>, você estuda com todos eles durante 12 meses.</p>
+        <p class="rv dl1">Ao lado dele, professores especialistas em cada matéria do edital: Constituição, Português, Matemática e RLM, Informática, História, Geografia e Legislação. Com a <b>Assinatura Premium Anual</b>, você estuda com todos eles durante 1 ano.</p>
       </div>
       <div class="prof-foot">
-        <div class="selo rv"><img src="img/black-friday-240.webp" alt="Black Friday Instituto Souto" width="240" height="89" loading="lazy"><div><small>Black Friday</small><b>Instituto<br>Souto</b></div></div>
+        <div class="selo rv" style="background:#0d0f12;padding:12px 16px;border-radius:12px"><img src="img/logo-souto.webp" alt="Instituto Souto" width="320" height="127" loading="lazy"><div style="color:#f1f2f4"><small style="color:#8f97a3">Assinatura</small><b>Premium<br>Anual</b></div></div>
         <div class="btn-wrap rv dl1"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero assinar</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
         <ul class="lista rv dl2">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Todos os cursos por 1 ano</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.6v6.8l5.6-3.4z" fill="url(#gw)" stroke="none"/></svg>App do Instituto Souto incluso</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Todas as PMs do Sudeste e Guardas do RJ</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.6v6.8l5.6-3.4z" fill="url(#gw)" stroke="none"/></svg>Cursos novos inclusos por 1 ano</li>
         </ul>
       </div>
     </div>
   </section>
 </div>
+<!-- ============ FAÇA AS CONTAS + OFERTA FINAL ============ -->
+<section class="final" aria-labelledby="t-final">
+  <div class="c">
+    <p class="etq rv" style="justify-content:center;margin-bottom:16px"><i></i>Faça as contas<i></i></p>
+    <h2 class="tit rv" id="t-final"><span class="dgw">Um curso custa R$ 397.</span> <span class="dgb">A assinatura te dá todos.</span></h2>
+    <div class="contas">
+      <div class="rv"><b>&lt; R$ 2,20</b><span>por dia</span><p>R$ 797 no Pix divididos pelos 365 dias de acesso.</p></div>
+      <div class="rv dl1"><b>R$ 3.970</b><span>se comprasse separado</span><p>Todos os cursos comprados um a um, com tudo o que vem em cada um.</p></div>
+      <div class="rv dl2"><b>80%</b><span>de desconto</span><p>De R$ 3.970 por R$ 797 no Pix, no preço de Black Friday.</p></div>
+    </div>
+    <div class="oferta rv">
+      <span class="selo-bf">Preço de Black Friday</span>
+      <h3>Assinatura Premium Anual</h3>
+      <p class="sub2" style="margin-top:8px">Todas as PMs do Sudeste e as Guardas do RJ, cursos novos e todos os benefícios, por 1 ano.</p>
+      <p class="de">de <s>R$&nbsp;3.970</s> por</p>
+      <span class="preco-final">R$&nbsp;797</span>
+      <span class="pix">à vista no Pix</span>
+      <p class="cartao">ou <b>R$&nbsp;997 no cartão</b></p>
+      <div class="btn-wrap"><a class="btn checkout" href="https://pay.hub.la/IVrfsskq7SX36LkzSkJi" rel="noopener"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Garantir minha assinatura</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+    </div>
+    <div class="garantia rv"><span class="gs">7<small>DIAS</small></span><p><b>Garantia de 7 dias.</b> Entre, conheça a plataforma e as aulas. Se não for para você, é só pedir o reembolso dentro de 7 dias.</p></div>
+  </div>
+</section>
 <footer>© <span id="ano">2026</span> INSTITUTO SOUTO • Curso preparatório independente, sem vínculo com as corporações citadas ou com as bancas organizadoras.</footer>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -565,7 +768,7 @@
 // 1) Link do checkout da assinatura anual (Hubla). As UTMs da página (utm_*, fbclid) são repassadas pro checkout.
 const CHECKOUT_URL = "https://pay.hub.la/IVrfsskq7SX36LkzSkJi?utm_source=Grupo";
 // WhatsApp de vendas (usado enquanto o checkout estiver vazio)
-const WHATS_VENDAS = "https://wa.me/5521966416464?text=" + encodeURIComponent("Olá! Quero a assinatura anual da Black Friday Souto (todos os cursos + app por R$ 797).");
+const WHATS_VENDAS = "https://wa.me/5521966416464?text=" + encodeURIComponent("Olá! Quero a Assinatura Premium Anual no preço de Black Friday (R$ 797 no Pix ou R$ 997 no cartão).");
 // 2) ID do Pixel da Meta (só números). Vazio = sem pixel.
 const PIXEL_ID = "";
 /* ===================================================================== */
