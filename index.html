@@ -370,6 +370,44 @@
     .lista{justify-items:center}
   }
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cur{display:none}}
+
+  /* ============ PROVAS SOCIAIS ============ */
+  .provas{position:relative;padding:100px 0 90px;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(255,198,74,.07),transparent 70%),var(--bg);border-top:1px solid #1e1d1a;overflow:hidden}
+  .provas .etq{justify-content:center;margin-bottom:18px}
+  .num-aprov{display:flex;justify-content:center;gap:clamp(18px,4vw,56px);margin:34px auto 0;flex-wrap:wrap}
+  .num-aprov div{text-align:center}
+  .num-aprov b{display:block;font:600 clamp(34px,4.4vw,52px)/1 var(--f);letter-spacing:-.04em;color:var(--gold)}
+  .num-aprov span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--txt3)}
+  .phones{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:48px}
+  .phone{position:relative;aspect-ratio:9/18.4;border-radius:24px;padding:5px;cursor:pointer;border:0;background:linear-gradient(145deg,#3a3628,#121212 45%,#0b0b0b 60%,#2e2a20);box-shadow:0 0 0 1px rgba(255,198,74,.14),0 20px 40px -24px #000;transition:box-shadow .3s,transform .3s;font-family:inherit;color:#fff}
+  .phone:hover{transform:translateY(-4px)}
+  .phone.on{box-shadow:0 0 0 2px var(--gold),0 0 34px -6px rgba(255,198,74,.55)}
+  .phone .scr{position:absolute;inset:5px;border-radius:19px;overflow:hidden;background:#000 center/cover no-repeat}
+  .phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .phone .ilha{position:absolute;top:6px;left:50%;z-index:3;width:32%;height:11px;margin-left:-16%;border-radius:99px;background:#000}
+  .phone .sh{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(0,0,0,.4),transparent 25%,transparent 58%,rgba(0,0,0,.85));pointer-events:none}
+  .phone .play{position:absolute;z-index:3;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;display:grid;place-items:center;background:rgba(255,198,74,.92);color:#151106;box-shadow:0 0 0 6px rgba(255,198,74,.2);transition:opacity .25s,transform .25s}
+  .phone.on .play{opacity:0;transform:scale(.6)}
+  .phone .quem{position:absolute;z-index:3;left:10px;right:10px;bottom:12px;text-align:left;font-size:10.5px;line-height:1.25;color:rgba(255,255,255,.85)}
+  .phone .quem b{display:block;color:var(--gold);font-size:12px}
+  .deps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  .dcard{display:grid;grid-template-columns:1fr 118px;align-items:stretch;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(28,24,18,.9),rgba(15,14,11,.95));border:1px solid rgba(255,198,74,.2)}
+  .dcard .q{padding:20px 18px;display:flex;flex-direction:column;gap:10px}
+  .dcard .q p{font-size:14.5px;line-height:1.5;color:var(--txt2)}
+  .dcard .q b{margin-top:auto;font-size:15px}
+  .dcard .q small{font-size:12px;color:var(--gold);letter-spacing:.04em}
+  .dcard .aspas{font:700 40px/.6 Georgia,serif;color:var(--gold)}
+  .dcard img{width:100%;height:100%;object-fit:cover}
+  .marq{margin-top:56px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .marq-t{display:flex;gap:12px;width:max-content;animation:marq 70s linear infinite}
+  .marq:hover .marq-t{animation-play-state:paused}
+  .marq img{width:200px;height:250px;border-radius:14px;object-fit:cover;border:1px solid rgba(255,198,74,.16)}
+  @keyframes marq{to{transform:translateX(-50%)}}
+  .provas .centro{display:flex;flex-direction:column;align-items:center;margin-top:52px;text-align:center}
+  .provas .centro .nota{margin-bottom:22px;font-size:clamp(18px,2vw,22px);color:#e9e9ed}
+  @media (max-width:1000px){.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;scrollbar-width:none;margin-left:-24px;margin-right:-24px;padding:4px 24px 8px}.phones::-webkit-scrollbar{display:none}.phone{flex:none;width:min(42vw,180px);scroll-snap-align:start}.deps{grid-template-columns:1fr}}
+  @media (max-width:899px){.provas{padding:70px 0 64px}.marq img{width:150px;height:188px}}
+  @media (prefers-reduced-motion:reduce){.marq-t{animation:none}}
 </style>
 </head>
 <body>
@@ -417,6 +455,10 @@
 
         <li style="--i:7"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span></span><span class="nm"><small>Preparatórios</small>Todos os outros cursos do Prof. Ismael</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span></span><span class="nm"><small>App</small>App do Instituto Souto</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg></span></span><span class="nm"><small>Bônus</small>Correção de redação</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/></svg></span></span><span class="nm"><small>Mentoria</small>Fale com o mentor</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="3.5" y="3.5" width="17" height="17" rx="3"/></svg></span></span><span class="nm"><small>Prática</small>Banco de questões comentadas</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
+        <li style="--i:8"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span></span><span class="nm"><small>Estratégia</small>Plano de estudos e painel de desempenho</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
         <li style="--i:9"><span class="slot"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span></span><span class="nm"><small>Acesso</small>12 meses de acesso</span><span class="pontos"></span><span class="val">✓ Incluso</span></li>
       </ul>
       <div class="preco-bloq" id="preco">
@@ -452,6 +494,28 @@
       <span>Meus cursos</span><span>Plano de estudos</span><span>Banco de questões</span><span>Flashcards</span><span>Discursiva</span><span>Fale com o mentor</span><span>Desempenho</span><span>Pontuação</span>
     </div>
     <div class="gcards" id="gcards"></div>
+  </div>
+</section>
+
+<!-- ============ PROVAS SOCIAIS ============ -->
+<section class="provas" aria-labelledby="t-provas">
+  <div class="c">
+    <p class="etq rv"><i></i>Resultado comprovado<i></i></p>
+    <h2 class="tit rv" id="t-provas"><span class="dgw">Quem estudou aqui</span> <span class="dgb">está fardado.</span></h2>
+    <p class="sub2 rv dl1">Mais de 4.000 alunos aprovados com o Prof. Ismael Souto. Toque em um vídeo para ouvir o depoimento com som.</p>
+    <div class="phones" id="phones"></div>
+    <div class="deps">
+      <article class="dcard rv"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>O método focado no edital fez toda a diferença. Eu sabia exatamente o que estudar e cheguei na prova confiante.</p><b>Sd. Suellen Polen</b><small>Aprovada na PMERJ</small></div><img src="img/depo-1.webp" alt="Soldado Suellen Polen na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
+      <article class="dcard rv dl1"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>As aulas e as apostilas foram essenciais para a minha rotina. Os professores vão direto ao ponto, sem enrolação.</p><b>Sd. L. Santos</b><small>Aprovado na PMERJ</small></div><img src="img/depo-2.webp" alt="Soldado L. Santos na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
+      <article class="dcard rv"><div class="q"><span class="aspas" aria-hidden="true">“</span><p>Eu já tinha reprovado antes. A equipe do Instituto Souto me ajudou a corrigir os erros e focar na banca. O resultado veio!</p><b>Sd. Corecha</b><small>Aprovada na PMERJ</small></div><img src="img/depo-3.webp" alt="Soldado Corecha na formatura com o Prof. Ismael" width="440" height="499" loading="lazy" decoding="async"></article>
+    </div>
+  </div>
+  <div class="marq" role="img" aria-label="Fotos de formaturas de alunos aprovados do Instituto Souto"><div class="marq-t" id="marq"></div></div>
+  <div class="c">
+    <div class="centro">
+      <p class="nota rv">A próxima farda pode ser a sua. <b>Comece com a assinatura anual.</b></p>
+      <div class="btn-wrap rv dl1"><a class="btn ir-preco" href="#preco"><svg class="wa-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#cart"/></svg>Quero ser o próximo aprovado</a><span class="cur" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#seta"/></svg><b>Você</b></span></div>
+    </div>
   </div>
 </section>
 
@@ -565,6 +629,27 @@ document.querySelectorAll(".ir-preco").forEach(a => a.addEventListener("click", 
   scrollTo({top: y, behavior: reduz ? "auto" : "smooth"});
   alvo.classList.remove("pisca-preco"); void alvo.offsetWidth; alvo.classList.add("pisca-preco");
 }));
+/* ---------- provas sociais: depoimentos em vídeo + formaturas ---------- */
+(function(){
+  const D=[["Aprovado","GM Duque de Caxias"],["Aprovada","GM Duque de Caxias"],["Aluno","Instituto Souto"],["Aluno","Instituto Souto"],["Aluna","Instituto Souto"],["Aluno","Instituto Souto"]];
+  const box=document.getElementById("phones");
+  box.innerHTML=D.map((d,i)=>'<button class="phone" type="button" aria-pressed="false" aria-label="Depoimento em vídeo: '+d[0]+', '+d[1]+'. Toque para ouvir"><span class="scr" data-poster="img/dep'+(i+1)+'-poster.webp"><span class="ilha"></span><span class="sh"></span><span class="play" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></span><span class="quem">'+d[0]+'<b>'+d[1]+'</b></span></span></button>').join("");
+  const M=document.getElementById("marq"), F=[];
+  for(let i=1;i<=16;i++) F.push('<img src="img/aprovado-'+i+'.webp" alt="" width="300" height="375" loading="lazy" decoding="async">');
+  M.innerHTML=F.join("")+F.join("");
+  const fones=[...box.children];
+  const liga=()=>fones.forEach(b=>{const s=b.firstChild; s.style.backgroundImage="url("+s.dataset.poster+")";});
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){liga();io.disconnect();}},{rootMargin:"600px 0px"});io.observe(box);} else liga();
+  fones.forEach((b,i)=>b.addEventListener("click",()=>{
+    let v=b.querySelector("video");
+    const tocando=b.classList.contains("on");
+    fones.forEach(o=>{const ov=o.querySelector("video"); if(ov){ov.pause();} o.classList.remove("on"); o.setAttribute("aria-pressed","false");});
+    if(tocando) return;
+    if(!v){v=document.createElement("video"); v.src=VIDEO_BASE+"dep"+(i+1)+".mp4"; v.playsInline=true; v.setAttribute("playsinline",""); v.loop=true; b.firstChild.prepend(v);}
+    v.muted=false; b.classList.add("on"); b.setAttribute("aria-pressed","true");
+    const p=v.play(); if(p&&p.catch) p.catch(()=>{v.muted=true; v.play();});
+  }));
+})();
 /* ---------- demonstrações do app (vídeos curtos em loop, iguais aos do Angra) ---------- */
 (function(){
   const GIFS = [
